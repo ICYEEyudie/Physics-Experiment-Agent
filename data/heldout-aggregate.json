@@ -1,0 +1,351 @@
+{
+  "status": "EXTERNAL_SINGLE_REVIEWER_SCORED",
+  "summary": {
+    "A": {
+      "semantic": [
+        106,
+        110
+      ],
+      "relaxed": [
+        107,
+        110
+      ],
+      "language": [
+        100,
+        110
+      ],
+      "joint": [
+        96,
+        110
+      ],
+      "numerical_fields": [
+        145,
+        145
+      ],
+      "numerical_tasks": [
+        90,
+        90
+      ],
+      "answered": [
+        110,
+        110
+      ],
+      "whole_sequences": [
+        91,
+        95
+      ],
+      "multi_turn_sequences": [
+        15,
+        15
+      ],
+      "latency_ms": {
+        "mean": 5247.281818181818,
+        "median": 5026.5,
+        "p95": 8123.349999999999
+      }
+    },
+    "B": {
+      "semantic": [
+        105,
+        110
+      ],
+      "relaxed": [
+        106,
+        110
+      ],
+      "language": [
+        95,
+        110
+      ],
+      "joint": [
+        94,
+        110
+      ],
+      "numerical_fields": [
+        143,
+        145
+      ],
+      "numerical_tasks": [
+        89,
+        90
+      ],
+      "answered": [
+        106,
+        110
+      ],
+      "whole_sequences": [
+        90,
+        95
+      ],
+      "multi_turn_sequences": [
+        15,
+        15
+      ],
+      "latency_ms": {
+        "mean": 8894.554545454546,
+        "median": 8868.0,
+        "p95": 13942.85
+      }
+    }
+  },
+  "by_group": {
+    "coupled_oscillator_three_spring": {
+      "A": [
+        22,
+        22
+      ],
+      "B": [
+        22,
+        22
+      ]
+    },
+    "free_fall_with_restitution": {
+      "A": [
+        22,
+        22
+      ],
+      "B": [
+        20,
+        22
+      ]
+    },
+    "ideal_free_fall": {
+      "A": [
+        21,
+        22
+      ],
+      "B": [
+        22,
+        22
+      ]
+    },
+    "incline_friction": {
+      "A": [
+        21,
+        22
+      ],
+      "B": [
+        22,
+        22
+      ]
+    },
+    "small_angle_pendulum": {
+      "A": [
+        20,
+        22
+      ],
+      "B": [
+        19,
+        22
+      ]
+    }
+  },
+  "by_tag": {
+    "ambiguity": {
+      "A": [
+        4,
+        5
+      ],
+      "B": [
+        4,
+        5
+      ]
+    },
+    "boundary": {
+      "A": [
+        5,
+        5
+      ],
+      "B": [
+        5,
+        5
+      ]
+    },
+    "comparison": {
+      "A": [
+        9,
+        9
+      ],
+      "B": [
+        8,
+        9
+      ]
+    },
+    "explanation": {
+      "A": [
+        13,
+        13
+      ],
+      "B": [
+        13,
+        13
+      ]
+    },
+    "illegal": {
+      "A": [
+        7,
+        10
+      ],
+      "B": [
+        8,
+        10
+      ]
+    },
+    "model_selection": {
+      "A": [
+        5,
+        5
+      ],
+      "B": [
+        5,
+        5
+      ]
+    },
+    "multiturn": {
+      "A": [
+        30,
+        30
+      ],
+      "B": [
+        30,
+        30
+      ]
+    },
+    "numeric_prediction": {
+      "A": [
+        38,
+        38
+      ],
+      "B": [
+        37,
+        38
+      ]
+    },
+    "parameter_update": {
+      "A": [
+        61,
+        61
+      ],
+      "B": [
+        61,
+        61
+      ]
+    },
+    "unit_conversion": {
+      "A": [
+        10,
+        10
+      ],
+      "B": [
+        10,
+        10
+      ]
+    },
+    "unseen_parameter_combo": {
+      "A": [
+        7,
+        7
+      ],
+      "B": [
+        7,
+        7
+      ]
+    },
+    "unsupported": {
+      "A": [
+        5,
+        5
+      ],
+      "B": [
+        4,
+        5
+      ]
+    }
+  },
+  "paired": {
+    "both_correct": 102,
+    "a_only": 4,
+    "b_only": 3,
+    "both_wrong": 1,
+    "mcnemar_exact_p": 1,
+    "delta_B_minus_A_percentage_points": -0.9090909090909091,
+    "sequence_cluster_bootstrap_95_percent_interval_pp": [
+      -5.660377358490566,
+      3.7383177570093458
+    ]
+  },
+  "mae_common_available_by_unit": {
+    "m": {
+      "n": 26,
+      "A": 1.878838964750265e-16,
+      "B": 1.878838964750265e-16
+    },
+    "s": {
+      "n": 44,
+      "A": 0.002701372239643295,
+      "B": 8.288715074116316e-05
+    },
+    "m/s\u00b2": {
+      "n": 2,
+      "A": 0.0,
+      "B": 0.0
+    },
+    "m/s": {
+      "n": 22,
+      "A": 0.0016941865738025726,
+      "B": 2.0488995039985075e-07
+    },
+    "kg": {
+      "n": 3,
+      "A": 0.0,
+      "B": 0.0
+    },
+    "1": {
+      "n": 5,
+      "A": 0.0,
+      "B": 0.0
+    },
+    "J": {
+      "n": 1,
+      "A": 0.0023999999999944066,
+      "B": 0.0
+    },
+    "Hz": {
+      "n": 36,
+      "A": 0.0003920605624294067,
+      "B": 6.520075635322832e-05
+    },
+    "rad": {
+      "n": 1,
+      "A": 1.9755119659778386e-05,
+      "B": 4.4880340221986614e-08
+    },
+    "deg": {
+      "n": 3,
+      "A": 0.011649607640670467,
+      "B": 1.719027338253909e-07
+    }
+  },
+  "B_execution": {
+    "clarify": {
+      "passed": 5,
+      "total": 5
+    },
+    "execute": {
+      "passed": 84,
+      "total": 85
+    },
+    "query": {
+      "passed": 5,
+      "total": 5
+    },
+    "reject": {
+      "passed": 8,
+      "total": 10
+    },
+    "unsupported_or_generate": {
+      "passed": 4,
+      "total": 5
+    }
+  }
+}

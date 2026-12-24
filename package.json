@@ -1,0 +1,35 @@
+{
+  "name": "physics-experiment-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build --config vite.pages.config.ts --outDir docs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "preview": "node scripts/serve-pages.ts docs 4174 /physics-experiment-agent/",
+    "test:pages": "node scripts/check-pages.ts docs data/pages-verification",
+    "verify:physics": "node scripts/benchmarks.ts",
+    "reproduce:spatial": "node scripts/spatial-paper-experiments.ts data/reproduced-sweeps"
+  },
+  "dependencies": {
+    "ajv": "8.20.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "playwright": "1.66.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.4"
+  }
+}

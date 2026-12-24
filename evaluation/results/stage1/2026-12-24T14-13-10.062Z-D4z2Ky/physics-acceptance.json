@@ -1,0 +1,3755 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "id": "20m",
+      "runId": "ebd9d1b8-46a4-4fe9-8afc-e133c3bb31ab",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 2.019275109384609
+      },
+      "samples": 203,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 2.019275109384609,
+          "reference": 2.019275109384609,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 2.019275109384609,
+          "reference": 2.019275109384609,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 17.5273895,
+          "reference": 17.527389499999998,
+          "error": 3.552713678800501e-15,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 196.2,
+          "reference": 196.20000000000002,
+          "error": 2.842170943040401e-14,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "20m-heavy",
+      "runId": "8cac27e4-2499-4bb7-bbbd-78fd20aa27df",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 2.019275109384609
+      },
+      "samples": 203,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 0.000003924000000000001,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 0.000003924000000000001,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 0.000003924000000000001,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 0.000003924000000000001,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 2.019275109384609,
+          "reference": 2.019275109384609,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 2.019275109384609,
+          "reference": 2.019275109384609,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 17.5273895,
+          "reference": 17.527389499999998,
+          "error": 3.552713678800501e-15,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 1962,
+          "reference": 1962.0000000000002,
+          "error": 2.2737367544323206e-13,
+          "tolerance": 0.000003924000000000001,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "initial-upward",
+      "runId": "0b3f1c28-0e79-4610-b517-0480f0cd634d",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 0.8154943934760448
+      },
+      "samples": 83,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1.6e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1.6e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1.6e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1.6e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 0.8154943934760448,
+          "reference": 0.8154943934760448,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 0.8154943934760448,
+          "reference": 0.8154943934760448,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 0.17182549999999963,
+          "reference": 0.1718255000000002,
+          "error": 5.551115123125783e-16,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 7.999999999999998,
+          "reference": 8,
+          "error": 1.7763568394002505e-15,
+          "tolerance": 1.6e-8,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "initial-contact",
+      "runId": "594bd2ed-7525-4176-9f43-c1c86d138342",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 0
+      },
+      "samples": 1,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 4e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 4e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 4e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 4e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 4e-9,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "airborne-at-end",
+      "runId": "a0d3b89a-5052-437a-af23-6d79567eb455",
+      "status": "PASS",
+      "summary": {
+        "impactTime": null
+      },
+      "samples": 51,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 0.5,
+          "reference": 0.5,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": null,
+          "reference": null,
+          "error": null,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 196.2,
+          "reference": 196.20000000000002,
+          "error": 2.842170943040401e-14,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "fall-unseen",
+      "runId": "6c681909-fe66-47c3-84e9-1c4f5200f7d5",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 2.031260990582819
+      },
+      "samples": 56,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": -10.662574735963169,
+          "reference": -10.662574735963167,
+          "error": 1.7763568394002505e-15,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 210.3274250000001,
+          "reference": 210.327425,
+          "error": 8.526512829121202e-14,
+          "tolerance": 4.2065485e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 4.2065485e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 4.2065485e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 210.3274250000001,
+          "reference": 210.327425,
+          "error": 8.526512829121202e-14,
+          "tolerance": 4.2065485e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 2.031260990582819,
+          "reference": 2.031260990582819,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 2.031260990582819,
+          "reference": 2.031260990582819,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 8.3583376,
+          "reference": 8.358337599999999,
+          "error": 1.7763568394002505e-15,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 210.3274250000001,
+          "reference": 210.327425,
+          "error": 8.526512829121202e-14,
+          "tolerance": 4.2065485e-7,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "bounce-0",
+      "runId": "014f2f70-8ea0-489d-a0ec-12dc10fd3742",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 2.019275109384609,
+        "firstBounceHeight": 0,
+        "impactCount": 1,
+        "cutoffLoss": 0,
+        "energyLoss": 196.20000000000002
+      },
+      "samples": 2402,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 24,
+          "reference": 24,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 2.019275109384609,
+          "reference": 2.019275109384609,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 17.5273895,
+          "reference": 17.527389499999998,
+          "error": 3.552713678800501e-15,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 196.2,
+          "reference": 196.20000000000002,
+          "error": 2.842170943040401e-14,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rebound apex summary",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count summary",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss summary",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy loss summary",
+          "actual": 196.20000000000002,
+          "reference": 196.20000000000002,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "bounce-0.5",
+      "runId": "aa5a5cad-8909-412e-a19d-f81447c3e8e8",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 2.019275109384609,
+        "firstBounceHeight": 5,
+        "impactCount": 9,
+        "cutoffLoss": 0.0007484436035156251,
+        "energyLoss": 196.20000000000002
+      },
+      "samples": 2418,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 9,
+          "reference": 9,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 5.048187773461522,
+          "reference": 5.048187773461523,
+          "error": 8.881784197001252e-16,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 24,
+          "reference": 24,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 2.019275109384609,
+          "reference": 2.019275109384609,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 0.6559094413402408,
+          "reference": 0.6559094413402455,
+          "error": 4.773959005888173e-15,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 2.4583581605404086,
+          "reference": 2.4583581605404174,
+          "error": 8.881784197001252e-15,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 196.2,
+          "reference": 196.20000000000002,
+          "error": 2.842170943040401e-14,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rebound apex summary",
+          "actual": 5,
+          "reference": 5,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count summary",
+          "actual": 9,
+          "reference": 9,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss summary",
+          "actual": 0.0007484436035156251,
+          "reference": 0.0007484436035156251,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy loss summary",
+          "actual": 196.20000000000002,
+          "reference": 196.20000000000002,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "bounce-0.8",
+      "runId": "99377f0c-fa6f-4653-9957-6353edf29b1b",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 2.019275109384609,
+        "firstBounceHeight": 12.8,
+        "impactCount": 27,
+        "cutoffLoss": 0.0011469864849772962,
+        "energyLoss": 196.2
+      },
+      "samples": 2454,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 27,
+          "reference": 27,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 11.556715306029997,
+          "reference": 11.556715306029993,
+          "error": 3.552713678800501e-15,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": -12.67781684676033,
+          "reference": -12.677816846760331,
+          "error": 1.7763568394002505e-15,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 10.142253477408264,
+          "reference": 10.142253477408266,
+          "error": 1.7763568394002505e-15,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 80.36352000000001,
+          "reference": 80.36352000000004,
+          "error": 2.842170943040401e-14,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 51.432652800000014,
+          "reference": 51.432652800000035,
+          "error": 2.1316282072803006e-14,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 28.930867199999994,
+          "reference": 28.9308672,
+          "error": 7.105427357601002e-15,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 24,
+          "reference": 24,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 2.019275109384609,
+          "reference": 2.019275109384609,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 0.00043774471839396736,
+          "reference": 0.00043774471837032536,
+          "error": 2.364200415300166e-14,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 5.8702193776955465,
+          "reference": 5.870219377695511,
+          "error": 3.552713678800501e-14,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 51.4326528,
+          "reference": 51.432652800000035,
+          "error": 3.552713678800501e-14,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rebound apex summary",
+          "actual": 12.8,
+          "reference": 12.8,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count summary",
+          "actual": 27,
+          "reference": 27,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss summary",
+          "actual": 0.0011469864849772962,
+          "reference": 0.0011469864849772962,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy loss summary",
+          "actual": 196.2,
+          "reference": 196.20000000000002,
+          "error": 2.842170943040401e-14,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "bounce-1",
+      "runId": "579f27b3-1648-400b-9c3f-d4d108181b74",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 2.019275109384609,
+        "firstBounceHeight": 20,
+        "impactCount": 6,
+        "cutoffLoss": 0,
+        "energyLoss": 0
+      },
+      "samples": 2412,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 6,
+          "reference": 6,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 10.096375546923046,
+          "reference": 10.096375546923044,
+          "error": 1.7763568394002505e-15,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 24,
+          "reference": 24,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 2.019275109384609,
+          "reference": 2.019275109384609,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 0.6858644311309606,
+          "reference": 0.6858644311309092,
+          "error": 5.140332604014475e-14,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": -12.501367061621913,
+          "reference": -12.501367061621934,
+          "error": 2.1316282072803006e-14,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 196.20000000000007,
+          "reference": 196.20000000000002,
+          "error": 5.684341886080802e-14,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rebound apex summary",
+          "actual": 20,
+          "reference": 20,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count summary",
+          "actual": 6,
+          "reference": 6,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss summary",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy loss summary",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3.9240000000000005e-7,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "bounce-rest-cutoff",
+      "runId": "47e2723b-49da-4f4c-8f92-542900345885",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 0.02019275109384609,
+        "firstBounceHeight": 0.0003200000000000001,
+        "impactCount": 2,
+        "cutoffLoss": 0.0005022720000000002,
+        "energyLoss": 0.019620000000000002
+      },
+      "samples": 904,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 2,
+          "reference": 2,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 2e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 2e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 2e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 2e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 9,
+          "reference": 9,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 0.02019275109384609,
+          "reference": 0.02019275109384609,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 0.0003200000000000001,
+          "reference": 0.00032000000000000013,
+          "error": 5.421010862427522e-20,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 2e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rebound apex summary",
+          "actual": 0.0003200000000000001,
+          "reference": 0.0003200000000000001,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count summary",
+          "actual": 2,
+          "reference": 2,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss summary",
+          "actual": 0.0005022720000000002,
+          "reference": 0.0005022720000000002,
+          "error": 0,
+          "tolerance": 2e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy loss summary",
+          "actual": 0.019620000000000002,
+          "reference": 0.019620000000000002,
+          "error": 0,
+          "tolerance": 2e-9,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "bounce-exact-end",
+      "runId": "90d2c074-da2d-45fd-801b-aaa75a5a6ec3",
+      "status": "PASS",
+      "summary": {
+        "impactTime": 1,
+        "firstBounceHeight": null,
+        "impactCount": 1,
+        "cutoffLoss": 0,
+        "energyLoss": 18
+      },
+      "samples": 101,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact times",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Incoming velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Outgoing velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately before collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1.0000000000000001e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy immediately after collision",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1.0000000000000001e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1.0000000000000001e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Restitution energy loss",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1.0000000000000001e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Ground non-penetration",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Event kinds",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Terminal condition",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Last sample time",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "First contact summary",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 3e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic height",
+          "actual": 0.9500000000000002,
+          "reference": 0.9499999999999993,
+          "error": 8.881784197001252e-16,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Analytic velocity",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Acceleration by contact phase",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Mechanical energy by flight",
+          "actual": 50.00000000000001,
+          "reference": 50,
+          "error": 7.105427357601002e-15,
+          "tolerance": 1.0000000000000001e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rebound apex summary",
+          "actual": null,
+          "reference": null,
+          "error": null,
+          "tolerance": 1e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Impact count summary",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Rest cutoff loss summary",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 1.0000000000000001e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Energy loss summary",
+          "actual": 18,
+          "reference": 18,
+          "error": 0,
+          "tolerance": 1.0000000000000001e-7,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "in-phase",
+      "runId": "01042f0d-a526-40ee-9f50-bd8b71e7629b",
+      "status": "PASS",
+      "summary": {
+        "frequencyLow": 0.5513288954217921,
+        "frequencyHigh": 0.6752372371178296,
+        "beatPeriod": 8.070481666626803,
+        "energyTransferTime": null
+      },
+      "samples": 901,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x1",
+          "actual": 0.022476770271170402,
+          "reference": 0.022476831277037684,
+          "error": 6.100586728147173e-8,
+          "tolerance": 8.509831689392396e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x2",
+          "actual": 0.022476770271170402,
+          "reference": 0.02247683127703761,
+          "error": 6.100586720861334e-8,
+          "tolerance": 8.509831689392396e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v1",
+          "actual": 0.04487911429447602,
+          "reference": 0.044879320240042195,
+          "error": 2.0594556617709037e-7,
+          "tolerance": 0.0000029478675289613126,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v2",
+          "actual": 0.04487911429447602,
+          "reference": 0.04487932024004194,
+          "error": 2.059455659203513e-7,
+          "tolerance": 0.0000029478675289613126,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a1",
+          "actual": -0.26972124325404484,
+          "reference": -0.26972197532445236,
+          "error": 7.320704075164386e-7,
+          "tolerance": 0.000012506710292202181,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a2",
+          "actual": -0.26972124325404484,
+          "reference": -0.2697219753244511,
+          "error": 7.320704062396821e-7,
+          "tolerance": 0.000012506710292202181,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy1",
+          "actual": 1.0583999939792845,
+          "reference": 1.0583999999999991,
+          "error": 6.020714593546472e-9,
+          "tolerance": 0.000012130864591033193,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy2",
+          "actual": 1.0583999939792845,
+          "reference": 1.0583999999999996,
+          "error": 6.020715037635682e-9,
+          "tolerance": 0.000012130864591033193,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy",
+          "actual": 2.116799987958569,
+          "reference": 2.1167999999999987,
+          "error": 1.2041429631182154e-8,
+          "tolerance": 0.000003032723647758298,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Conservation of total energy",
+          "actual": 2.116799987958569,
+          "reference": 2.1167999999999996,
+          "error": 1.2041430519360574e-8,
+          "tolerance": 0.000004233699999999999,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Lower normal frequency",
+          "actual": 0.5513288954217921,
+          "reference": 0.5513288954217921,
+          "error": 0,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Upper normal frequency",
+          "actual": 0.6752372371178296,
+          "reference": 0.6752372371178296,
+          "error": 0,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal beat period",
+          "actual": 8.070481666626803,
+          "reference": 8.070481666626803,
+          "error": 0,
+          "tolerance": 1.6498299142610603e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Simulation final time",
+          "actual": 18,
+          "reference": 18,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Oscillator has uninterrupted motion",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "anti-phase",
+      "runId": "bee33ce0-a494-4989-88eb-e3d8b2610612",
+      "status": "PASS",
+      "summary": {
+        "frequencyLow": 0.5513288954217921,
+        "frequencyHigh": 0.6752372371178296,
+        "beatPeriod": 8.070481666626803,
+        "energyTransferTime": null
+      },
+      "samples": 901,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x1",
+          "actual": 0.03330167359894927,
+          "reference": 0.03330183889117205,
+          "error": 1.6529222278405253e-7,
+          "tolerance": 0.0000010422350243501816,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x2",
+          "actual": -0.03330167359894927,
+          "reference": -0.03330183889117199,
+          "error": 1.652922227216025e-7,
+          "tolerance": 0.0000010422350243501816,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v1",
+          "actual": -0.06400546130579507,
+          "reference": -0.0640061781349435,
+          "error": 7.168291484282996e-7,
+          "tolerance": 0.0000036103833901884495,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v2",
+          "actual": 0.06400546130579507,
+          "reference": 0.06400617813494325,
+          "error": 7.168291481784994e-7,
+          "tolerance": 0.0000036103833901884495,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a1",
+          "actual": -0.5994301247810868,
+          "reference": -0.5994331000410966,
+          "error": 0.0000029752600098076343,
+          "tolerance": 0.000015317527040906305,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a2",
+          "actual": 0.5994301247810868,
+          "reference": 0.5994331000410958,
+          "error": 0.000002975260009030478,
+          "tolerance": 0.000015317527040906305,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy1",
+          "actual": 1.5875999695211318,
+          "reference": 1.5875999999999992,
+          "error": 3.047886742990613e-8,
+          "tolerance": 0.00001819629188654978,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy2",
+          "actual": 1.5875999695211318,
+          "reference": 1.587599999999999,
+          "error": 3.0478867207861526e-8,
+          "tolerance": 0.00001819629188654978,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy",
+          "actual": 3.1751999390422636,
+          "reference": 3.175199999999998,
+          "error": 6.095773441572305e-8,
+          "tolerance": 0.000004549080471637445,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Conservation of total energy",
+          "actual": 3.1751999390422636,
+          "reference": 3.175199999999998,
+          "error": 6.095773441572305e-8,
+          "tolerance": 0.000006350499999999996,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Lower normal frequency",
+          "actual": 0.5513288954217921,
+          "reference": 0.5513288954217921,
+          "error": 0,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Upper normal frequency",
+          "actual": 0.6752372371178296,
+          "reference": 0.6752372371178296,
+          "error": 0,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal beat period",
+          "actual": 8.070481666626803,
+          "reference": 8.070481666626803,
+          "error": 0,
+          "tolerance": 1.6498299142610603e-9,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Simulation final time",
+          "actual": 18,
+          "reference": 18,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Oscillator has uninterrupted motion",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "weak-coupling",
+      "runId": "504ed335-40c0-4c0a-8b67-db03e566136c",
+      "status": "PASS",
+      "summary": {
+        "frequencyLow": 0.5513288954217921,
+        "frequencyHigh": 0.5955032684613765,
+        "beatPeriod": 22.637559543944292,
+        "energyTransferTime": 11.32803282686631
+      },
+      "samples": 1451,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x1",
+          "actual": -0.01596267538864792,
+          "reference": -0.015962574283193608,
+          "error": 1.0110545431082918e-7,
+          "tolerance": 8.898608553664143e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x2",
+          "actual": 0.0740021360453228,
+          "reference": 0.07400223025301951,
+          "error": 9.420769671308893e-8,
+          "tolerance": 8.898608553664143e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v1",
+          "actual": -0.06563981496272231,
+          "reference": -0.06563944840155847,
+          "error": 3.6656116383926296e-7,
+          "tolerance": 0.0000030825437853065082,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v2",
+          "actual": 0.2745211487960665,
+          "reference": 0.27452147152008527,
+          "error": 3.227240187864133e-7,
+          "tolerance": 0.0000030825437853065082,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a1",
+          "actual": 0.08123168818695763,
+          "reference": 0.08123035274004331,
+          "error": 0.0000013354469143161962,
+          "tolerance": 0.000011533795307772336,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a2",
+          "actual": -0.9922739474775208,
+          "reference": -0.9922752074838854,
+          "error": 0.0000012600063645784587,
+          "tolerance": 0.000011533795307772336,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy1",
+          "actual": 0.5326806121185381,
+          "reference": 0.5326805456731755,
+          "error": 6.644536265643097e-8,
+          "tolerance": 0.000009335966241869084,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy2",
+          "actual": 0.6139193742561914,
+          "reference": 0.6139194543268244,
+          "error": 8.0070633012852e-8,
+          "tolerance": 0.000009335966241869084,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy",
+          "actual": 1.1465999861648157,
+          "reference": 1.1465999999999996,
+          "error": 1.3835183887422886e-8,
+          "tolerance": 0.000002333999060467271,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Conservation of total energy",
+          "actual": 1.1465999861648157,
+          "reference": 1.1465999999999998,
+          "error": 1.3835184109467491e-8,
+          "tolerance": 0.0000022932999999999993,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Lower normal frequency",
+          "actual": 0.5513288954217921,
+          "reference": 0.5513288954217921,
+          "error": 0,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Upper normal frequency",
+          "actual": 0.5955032684613765,
+          "reference": 0.5955032684613765,
+          "error": 0,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal beat period",
+          "actual": 22.637559543944292,
+          "reference": 22.637559543944292,
+          "error": 0,
+          "tolerance": 1.2980740698407848e-8,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Simulation final time",
+          "actual": 29,
+          "reference": 29,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Oscillator has uninterrupted motion",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "strong-coupling",
+      "runId": "a5e274ae-d971-43b9-96b1-aba276477df2",
+      "status": "PASS",
+      "summary": {
+        "frequencyLow": 0.5513288954217921,
+        "frequencyHigh": 0.746502853332027,
+        "beatPeriod": 5.123634375749675,
+        "energyTransferTime": 2.5694840984124463
+      },
+      "samples": 901,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x1",
+          "actual": -0.05898921622630778,
+          "reference": -0.05898906783282441,
+          "error": 1.4839348336931346e-7,
+          "tolerance": 7.917890509955334e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x2",
+          "actual": 0.06467560171712458,
+          "reference": 0.06467577077922815,
+          "error": 1.6906210356659734e-7,
+          "tolerance": 7.917890509955334e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v1",
+          "actual": 0.07529697278360593,
+          "reference": 0.07529763192231065,
+          "error": 6.59138704714457e-7,
+          "tolerance": 0.0000027428130893858656,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v2",
+          "actual": 0.3346690047174018,
+          "reference": 0.33466973006188067,
+          "error": 7.253444788690722e-7,
+          "tolerance": 0.0000027428130893858656,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a1",
+          "actual": 0.5117554908153088,
+          "reference": 0.5117524761577357,
+          "error": 0.0000030146575731304637,
+          "tolerance": 0.000012864896836547855,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a2",
+          "actual": -0.8801781855827445,
+          "reference": -0.880181607639819,
+          "error": 0.0000034220570744869505,
+          "tolerance": 0.000012864896836547855,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy1",
+          "actual": 0.6663276139001184,
+          "reference": 0.6663272564299955,
+          "error": 3.574701229469568e-7,
+          "tolerance": 0.000009499458152159025,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy2",
+          "actual": 0.8330723516332158,
+          "reference": 0.8330727435700047,
+          "error": 3.9193678891269457e-7,
+          "tolerance": 0.000009499458152159025,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy",
+          "actual": 1.4993999629832935,
+          "reference": 1.4994,
+          "error": 3.701670658884382e-8,
+          "tolerance": 0.000002374872038039756,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Conservation of total energy",
+          "actual": 1.4993999629832935,
+          "reference": 1.4994,
+          "error": 3.701670658884382e-8,
+          "tolerance": 0.0000029988999999999998,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Lower normal frequency",
+          "actual": 0.5513288954217921,
+          "reference": 0.5513288954217921,
+          "error": 0,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Upper normal frequency",
+          "actual": 0.746502853332027,
+          "reference": 0.746502853332027,
+          "error": 0,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal beat period",
+          "actual": 5.123634375749675,
+          "reference": 5.123634375749675,
+          "error": 0,
+          "tolerance": 6.64961536185438e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Simulation final time",
+          "actual": 18,
+          "reference": 18,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Oscillator has uninterrupted motion",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "asymmetric-unseen",
+      "runId": "2adde158-87ba-4673-81d4-29f3f48d3cf7",
+      "status": "PASS",
+      "summary": {
+        "frequencyLow": 0.41429320740482917,
+        "frequencyHigh": 0.629127288759479,
+        "beatPeriod": 4.654754933176512,
+        "energyTransferTime": null
+      },
+      "samples": 420,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x1",
+          "actual": 0.025662692709978868,
+          "reference": 0.025662869909010046,
+          "error": 1.7719903117746627e-7,
+          "tolerance": 8.628787071754276e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x2",
+          "actual": 0.036807394538732024,
+          "reference": 0.03680724294683498,
+          "error": 1.5159189704211373e-7,
+          "tolerance": 8.628787071754276e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v1",
+          "actual": 0.3105755943836545,
+          "reference": 0.3105762499469958,
+          "error": 6.555633412785866e-7,
+          "tolerance": 0.0000018876453535217734,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v2",
+          "actual": 0.154961758531541,
+          "reference": 0.15496115972589894,
+          "error": 5.988056420713761e-7,
+          "tolerance": 0.0000018876453535217734,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a1",
+          "actual": -0.15716214548128507,
+          "reference": -0.15716477564024905,
+          "error": 0.0000026301589639843304,
+          "tolerance": 0.000007461687840832128,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a2",
+          "actual": -0.14773077959727096,
+          "reference": -0.14772835087333955,
+          "error": 0.000002428723931413579,
+          "tolerance": 0.000007461687840832128,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy1",
+          "actual": 0.5069437404763811,
+          "reference": 0.5069440754879128,
+          "error": 3.3501153162696085e-7,
+          "tolerance": 0.000007474061313982281,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy2",
+          "actual": 0.7254166987264667,
+          "reference": 0.7254169919286275,
+          "error": 2.9320216077266537e-7,
+          "tolerance": 0.000007474061313982281,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy",
+          "actual": 1.3997739457708631,
+          "reference": 1.3997739999999999,
+          "error": 5.422913673669427e-8,
+          "tolerance": 0.0000018685228284955704,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Conservation of total energy",
+          "actual": 1.3997739457708631,
+          "reference": 1.3997739999999999,
+          "error": 5.422913673669427e-8,
+          "tolerance": 0.0000027996479999999995,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Lower normal frequency",
+          "actual": 0.41429320740482917,
+          "reference": 0.4142932074048291,
+          "error": 5.551115123125783e-17,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Upper normal frequency",
+          "actual": 0.629127288759479,
+          "reference": 0.6291272887594789,
+          "error": 1.1102230246251565e-16,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal beat period",
+          "actual": 4.654754933176512,
+          "reference": 4.654754933176512,
+          "error": 0,
+          "tolerance": 5.488250239680226e-10,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Simulation final time",
+          "actual": 18,
+          "reference": 18,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Oscillator has uninterrupted motion",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "degenerate-modes",
+      "runId": "13f5999c-f92f-4619-a905-411547a83f0e",
+      "status": "PASS",
+      "summary": {
+        "frequencyLow": 0.5513288954217921,
+        "frequencyHigh": 0.5513288954217921,
+        "beatPeriod": null,
+        "energyTransferTime": null
+      },
+      "samples": 901,
+      "checks": [
+        {
+          "name": "Model and experiment identity",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Increasing trace times and correct channel dimensions",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Events in order, with exact samples",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Expected summary channels",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x1",
+          "actual": 0.02247652234920636,
+          "reference": 0.02247683127703765,
+          "error": 3.0892783128844137e-7,
+          "tolerance": 4.913350024474209e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference x2",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 4.913350024474209e-7,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v1",
+          "actual": 0.04487827757932053,
+          "reference": 0.04487932024004207,
+          "error": 0.00000104266072153969,
+          "tolerance": 0.0000017020097345356722,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference v2",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 0.0000017020097345356722,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a1",
+          "actual": -0.26971826819047634,
+          "reference": -0.26972197532445175,
+          "error": 0.0000037071339754057853,
+          "tolerance": 0.00000589591002936905,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference a2",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 0.00000589591002936905,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy1",
+          "actual": 1.0583999542839753,
+          "reference": 1.0584,
+          "error": 4.5716024743569506e-8,
+          "tolerance": 0.0000049525660246700024,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy2",
+          "actual": 0,
+          "reference": 0,
+          "error": 0,
+          "tolerance": 0.0000049525660246700024,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal reference energy",
+          "actual": 1.0583999542839753,
+          "reference": 1.0584,
+          "error": 4.5716024743569506e-8,
+          "tolerance": 0.0000012381490061675007,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Conservation of total energy",
+          "actual": 1.0583999542839753,
+          "reference": 1.0583999999999998,
+          "error": 4.57160245215249e-8,
+          "tolerance": 0.000002116899999999999,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Lower normal frequency",
+          "actual": 0.5513288954217921,
+          "reference": 0.5513288954217921,
+          "error": 0,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Upper normal frequency",
+          "actual": 0.5513288954217921,
+          "reference": 0.5513288954217921,
+          "error": 0,
+          "tolerance": 2e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Modal beat period",
+          "actual": null,
+          "reference": null,
+          "error": null,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Simulation final time",
+          "actual": 18,
+          "reference": 18,
+          "error": 0,
+          "tolerance": 1e-12,
+          "status": "PASS",
+          "reason": ""
+        },
+        {
+          "name": "Oscillator has uninterrupted motion",
+          "actual": 1,
+          "reference": 1,
+          "error": 0,
+          "tolerance": 0,
+          "status": "PASS",
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

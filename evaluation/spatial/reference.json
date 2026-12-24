@@ -1,0 +1,1644 @@
+{
+  "F01-1": {
+    "intent": "execute",
+    "modelId": "spatial_projectile",
+    "changes": {
+      "height": 2.4,
+      "vx": -1.2,
+      "velocity": 0.8,
+      "vz": 2.1,
+      "ax": 1.6,
+      "restitution": 0.45
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 9.81,
+          "restitution": 0.45,
+          "sleepSpeed": 0.05,
+          "ax": 1.6
+        },
+        "initial": {
+          "height": 2.4,
+          "velocity": 0.8,
+          "vx": -1.2,
+          "vz": 2.1
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "metrics": {
+          "impactTime": 0.7857844478096487,
+          "impactX": -0.44897557863596677,
+          "impactZ": 1.6501473404002625,
+          "firstBounceHeight": 0.4926055045871561
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "F02-1": {
+    "intent": "execute",
+    "modelId": "spatial_projectile",
+    "changes": {},
+    "comparison": [
+      "restitution",
+      0.25
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 9.81,
+          "restitution": 0.6,
+          "sleepSpeed": 0.05,
+          "ax": -1
+        },
+        "initial": {
+          "height": 4.2,
+          "velocity": -0.6,
+          "vx": 2,
+          "vz": -1.3
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "metrics": {
+          "impactX": 1.3572545791692974,
+          "impactZ": -1.1260666492653835,
+          "firstBounceHeight": 1.5186055045871558
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 9.81,
+          "restitution": 0.25,
+          "sleepSpeed": 0.05,
+          "ax": -1
+        },
+        "initial": {
+          "height": 4.2,
+          "velocity": -0.6,
+          "vx": 2,
+          "vz": -1.3
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "metrics": {
+          "impactX": 1.3572545791692974,
+          "impactZ": -1.1260666492653835,
+          "firstBounceHeight": 0.2636467889908257
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "F03-1": {
+    "intent": "execute",
+    "modelId": "spatial_projectile",
+    "changes": {},
+    "comparison": [
+      "ax",
+      0
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 9.81,
+          "restitution": 0.6,
+          "sleepSpeed": 0.05,
+          "ax": 1.4
+        },
+        "initial": {
+          "height": 1.8,
+          "velocity": 2.1,
+          "vx": -1.5,
+          "vz": 0.9
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "metrics": {
+          "impactX": -0.7712535652612156,
+          "finalRange": 3.24499614791759,
+          "impactTime": 0.8565602951348216
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 9.81,
+          "restitution": 0.6,
+          "sleepSpeed": 0.05,
+          "ax": 0
+        },
+        "initial": {
+          "height": 1.8,
+          "velocity": 2.1,
+          "vx": -1.5,
+          "vz": 0.9
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "metrics": {
+          "impactX": -1.2848404427022324,
+          "finalRange": 5.247856705360771,
+          "impactTime": 0.8565602951348216
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "F04-1": {
+    "intent": "execute",
+    "modelId": "spatial_projectile",
+    "changes": {
+      "duration": 0.3,
+      "ax": -1.5
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 9.81,
+          "restitution": 0.6,
+          "sleepSpeed": 0.05,
+          "ax": -1.5
+        },
+        "initial": {
+          "height": 7,
+          "velocity": 2,
+          "vx": 1,
+          "vz": 2
+        },
+        "solver": {
+          "duration": 0.3,
+          "step": 0.01
+        },
+        "metrics": {
+          "finalRange": 0.6434720273640494,
+          "impactTime": null,
+          "firstBounceHeight": null
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "F05-1": {
+    "intent": "execute",
+    "modelId": "spatial_projectile",
+    "changes": {
+      "restitution": 0
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 9.81,
+          "restitution": 0,
+          "sleepSpeed": 0.05,
+          "ax": 0
+        },
+        "initial": {
+          "height": 1.6,
+          "velocity": -0.4,
+          "vx": 2,
+          "vz": -1.5
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "metrics": {
+          "impactTime": 0.5318161771756805,
+          "finalRange": 7.5
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "F06-1": {
+    "intent": "reject"
+  },
+  "F07-1": {
+    "intent": "execute",
+    "modelId": "spatial_projectile",
+    "changes": {
+      "restitution": 0.8,
+      "vz": 3.2
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 9.81,
+          "restitution": 0.8,
+          "sleepSpeed": 0.05,
+          "ax": 0
+        },
+        "initial": {
+          "height": 2.7,
+          "velocity": 0.4,
+          "vx": -2,
+          "vz": 3.2
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "metrics": {
+          "impactZ": 2.508234776698671,
+          "firstBounceHeight": 1.733219164118246
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "F07-2": {
+    "intent": "execute",
+    "modelId": "spatial_projectile",
+    "changes": {
+      "restitution": 0.4
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 9.81,
+          "restitution": 0.4,
+          "sleepSpeed": 0.05,
+          "ax": 0
+        },
+        "initial": {
+          "height": 2.7,
+          "velocity": 0.4,
+          "vx": -2,
+          "vz": 3.2
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "metrics": {
+          "impactZ": 2.508234776698671,
+          "firstBounceHeight": 0.4333047910295615
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": {
+      "impactZ": 2.508234776698671,
+      "firstBounceHeight": 1.733219164118246
+    }
+  },
+  "F08-1": {
+    "intent": "execute",
+    "modelId": "spatial_projectile",
+    "changes": {
+      "gravity": 3.71,
+      "height": 1.6
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 3.71,
+          "restitution": 0.6,
+          "sleepSpeed": 0.05,
+          "ax": 0.8
+        },
+        "initial": {
+          "height": 1.6,
+          "velocity": 0.5,
+          "vx": 2.3,
+          "vz": 0.7
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "metrics": {
+          "impactTime": 1.0732254090974913,
+          "impactX": 2.9291435524172207
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "F08-2": {
+    "intent": "execute",
+    "modelId": "spatial_projectile",
+    "changes": {
+      "ax": -0.7
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "mass": 1,
+          "gravity": 3.71,
+          "restitution": 0.6,
+          "sleepSpeed": 0.05,
+          "ax": -0.7
+        },
+        "initial": {
+          "height": 1.6,
+          "velocity": 0.5,
+          "vx": 2.3,
+          "vz": 0.7
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "metrics": {
+          "impactTime": 1.0732254090974913,
+          "impactX": 2.0652839683678628
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": {
+      "impactTime": 1.0732254090974913,
+      "impactX": 2.9291435524172207
+    }
+  },
+  "S01-1": {
+    "intent": "execute",
+    "modelId": "spatial_springs",
+    "changes": {
+      "m1": 0.8,
+      "m2": 1.7,
+      "k1": 9,
+      "kc": 16,
+      "k2": 20,
+      "vz1": -0.6
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "m1": 0.8,
+          "m2": 1.7,
+          "k1": 9,
+          "k2": 20,
+          "kc": 16
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": -0.6,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.02
+        },
+        "metrics": {
+          "frequencyLow": 0.5420161194952386,
+          "frequencyHigh": 1.0169545416363877,
+          "energyInitial": 4.829815000000001
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "S02-1": {
+    "intent": "execute",
+    "modelId": "spatial_springs",
+    "changes": {},
+    "comparison": [
+      "kc",
+      19
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "m1": 0.9,
+          "m2": 1.8,
+          "k1": 8,
+          "k2": 15,
+          "kc": 4
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": 0.36,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.02
+        },
+        "metrics": {
+          "frequencyLow": 0.46424498664577796,
+          "frequencyHigh": 0.6241708234969733
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "m1": 0.9,
+          "m2": 1.8,
+          "k1": 8,
+          "k2": 15,
+          "kc": 19
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": 0.36,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.02
+        },
+        "metrics": {
+          "frequencyLow": 0.4644588833757002,
+          "frequencyHigh": 1.011260583602781
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "S03-1": {
+    "intent": "execute",
+    "modelId": "spatial_springs",
+    "changes": {},
+    "comparison": [
+      "m2",
+      2.4
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "m1": 1.2,
+          "m2": 1.8,
+          "k1": 10,
+          "k2": 14,
+          "kc": 9
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": 0.36,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.02
+        },
+        "metrics": {
+          "frequencyLow": 0.44999294836109627,
+          "frequencyHigh": 0.7226577732234967
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "m1": 1.2,
+          "m2": 2.4,
+          "k1": 10,
+          "k2": 14,
+          "kc": 9
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": 0.36,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.02
+        },
+        "metrics": {
+          "frequencyLow": 0.4074116987774162,
+          "frequencyHigh": 0.6912506024783303
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "S04-1": {
+    "intent": "execute",
+    "modelId": "spatial_springs",
+    "changes": {
+      "x2": 0.12,
+      "y2": -0.08,
+      "z2": 0.25,
+      "vy2": -0.5,
+      "duration": 2.8
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "m1": 1,
+          "m2": 1.5,
+          "k1": 10,
+          "k2": 14,
+          "kc": 7
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": 0.12,
+          "y2": -0.08,
+          "z2": 0.25,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": 0.36,
+          "vx2": 0.17,
+          "vy2": -0.5,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 2.8,
+          "step": 0.02
+        },
+        "metrics": {
+          "finalSpeed2": 0.770010420767311,
+          "energyInitial": 2.669325,
+          "frequencyLow": 0.492891510837822
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "S05-1": {
+    "intent": "execute",
+    "modelId": "spatial_springs",
+    "changes": {},
+    "comparison": [
+      "z1",
+      0.2
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "m1": 1.1,
+          "m2": 2.1,
+          "k1": 13,
+          "k2": 17,
+          "kc": 8
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": 0.36,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.02
+        },
+        "metrics": {
+          "energyInitial": 3.382250000000001,
+          "frequencyLow": 0.48076339168306387,
+          "frequencyHigh": 0.744309128981274
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "m1": 1.1,
+          "m2": 2.1,
+          "k1": 13,
+          "k2": 17,
+          "kc": 8
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": 0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": 0.36,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.02
+        },
+        "metrics": {
+          "energyInitial": 2.6782500000000002,
+          "frequencyLow": 0.48076339168306387,
+          "frequencyHigh": 0.744309128981274
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "S06-1": {
+    "intent": "unsupported"
+  },
+  "S07-1": {
+    "intent": "execute",
+    "modelId": "spatial_springs",
+    "changes": {
+      "vx1": 0.5,
+      "vz1": -0.4
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "m1": 0.7,
+          "m2": 1.4,
+          "k1": 10,
+          "k2": 14,
+          "kc": 6
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0.5,
+          "vy1": 0.45,
+          "vz1": -0.4,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.02
+        },
+        "metrics": {
+          "energyInitial": 2.6754050000000005,
+          "frequencyLow": 0.5314048340738491,
+          "frequencyHigh": 0.8114483746462751
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "S07-2": {
+    "intent": "execute",
+    "modelId": "spatial_springs",
+    "changes": {
+      "k1": 15
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "m1": 0.7,
+          "m2": 1.4,
+          "k1": 15,
+          "k2": 14,
+          "kc": 6
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0.5,
+          "vy1": 0.45,
+          "vz1": -0.4,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.02
+        },
+        "metrics": {
+          "frequencyLow": 0.5563525706742173,
+          "energyInitial": 3.0426550000000008
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": {
+      "frequencyLow": 0.5314048340738491,
+      "energyInitial": 2.6754050000000005
+    }
+  },
+  "S08-1": {
+    "intent": "execute",
+    "modelId": "spatial_springs",
+    "changes": {
+      "kc": 2.5,
+      "duration": 3
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "m1": 1,
+          "m2": 1.3,
+          "k1": 11,
+          "k2": 19,
+          "kc": 2.5
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": 0.36,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.02
+        },
+        "metrics": {
+          "frequencyHigh": 0.6693362869696775,
+          "frequencyLow": 0.5593496709694089,
+          "frequencyGap": 0.1099866160002686
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "S08-2": {
+    "intent": "execute",
+    "modelId": "spatial_springs",
+    "changes": {
+      "kc": 17.5
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "m1": 1,
+          "m2": 1.3,
+          "k1": 11,
+          "k2": 19,
+          "kc": 17.5
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": 0.36,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.02
+        },
+        "metrics": {
+          "frequencyHigh": 1.0513678996164433,
+          "frequencyLow": 0.572482089593154,
+          "frequencyGap": 0.4788858100232892
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": {
+      "frequencyHigh": 0.6693362869696775,
+      "frequencyLow": 0.5593496709694089,
+      "frequencyGap": 0.1099866160002686
+    }
+  },
+  "P01-1": {
+    "intent": "execute",
+    "modelId": "spherical_pendulum",
+    "changes": {
+      "length": 1.65,
+      "tilt": 0.41887902047863906,
+      "azimuth": -0.6981317007977318,
+      "radialSpeed": 0.35,
+      "tangentSpeed": -0.9
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "length": 1.65,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.41887902047863906,
+          "azimuth": -0.6981317007977318,
+          "radialSpeed": 0.35,
+          "tangentSpeed": -0.9
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "metrics": {
+          "minTilt": 0.21295365723317727,
+          "maxTilt": 0.43129279449144436,
+          "angularMomentumY": 0.6040039149675631
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "P02-1": {
+    "intent": "execute",
+    "modelId": "spherical_pendulum",
+    "changes": {},
+    "comparison": [
+      "tangentSpeed",
+      0
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "length": 1.3,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.48,
+          "azimuth": 0.37,
+          "radialSpeed": 0,
+          "tangentSpeed": 0.95
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "metrics": {
+          "minTilt": 0.25899117691528073,
+          "angularMomentumY": -0.5702972817937314
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "length": 1.3,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.48,
+          "azimuth": 0.37,
+          "radialSpeed": 0,
+          "tangentSpeed": 0
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "metrics": {
+          "minTilt": 0.0010546044156571998,
+          "angularMomentumY": 0
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "P03-1": {
+    "intent": "execute",
+    "modelId": "spherical_pendulum",
+    "changes": {},
+    "comparison": [
+      "tangentSpeed",
+      -0.9
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "length": 1.4,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.4,
+          "azimuth": 0,
+          "radialSpeed": 0.25,
+          "tangentSpeed": 0.9
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "metrics": {
+          "energyInitial": 1.520398308364377,
+          "angularMomentumY": -0.4906671113088996
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "length": 1.4,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.4,
+          "azimuth": 0,
+          "radialSpeed": 0.25,
+          "tangentSpeed": -0.9
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "metrics": {
+          "energyInitial": 1.520398308364377,
+          "angularMomentumY": 0.4906671113088996
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "P04-1": {
+    "intent": "execute",
+    "modelId": "spherical_pendulum",
+    "changes": {
+      "tangentSpeed": 0.9932071677364532
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "length": 1.1,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.3,
+          "azimuth": 0,
+          "radialSpeed": 0,
+          "tangentSpeed": 0.9932071677364532
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "metrics": {
+          "minTilt": 0.2999999999991245,
+          "maxTilt": 0.3000000000003236
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "P05-1": {
+    "intent": "execute",
+    "modelId": "spherical_pendulum",
+    "changes": {},
+    "comparison": [
+      "mass",
+      1.9
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "length": 1.5,
+          "mass": 0.8,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.47,
+          "azimuth": 0.35,
+          "radialSpeed": 0.11,
+          "tangentSpeed": 0.8
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "metrics": {
+          "energyInitial": 1.5372981113645872,
+          "angularMomentumY": -0.4347708339639055,
+          "finalSpeed": 1.7516304794975976
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "length": 1.5,
+          "mass": 1.9,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.47,
+          "azimuth": 0.35,
+          "radialSpeed": 0.11,
+          "tangentSpeed": 0.8
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "metrics": {
+          "energyInitial": 3.651083014490894,
+          "angularMomentumY": -1.0325807306642754,
+          "finalSpeed": 1.7516304794975976
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "P06-1": {
+    "intent": "unsupported"
+  },
+  "P07-1": {
+    "intent": "execute",
+    "modelId": "spherical_pendulum",
+    "changes": {
+      "length": 0.9,
+      "azimuth": 1.5707963267948966
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "length": 0.9,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.45,
+          "azimuth": 1.5707963267948966,
+          "radialSpeed": 0.05,
+          "tangentSpeed": 0.65
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "metrics": {
+          "energyInitial": 1.0914525333282163,
+          "angularMomentumY": -0.2544548374550697
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "P07-2": {
+    "intent": "execute",
+    "modelId": "spherical_pendulum",
+    "changes": {
+      "gravity": 4.905
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "length": 0.9,
+          "mass": 1,
+          "gravity": 4.905
+        },
+        "initial": {
+          "tilt": 0.45,
+          "azimuth": 1.5707963267948966,
+          "radialSpeed": 0.05,
+          "tangentSpeed": 0.65
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "metrics": {
+          "energyInitial": 0.6519762666641081,
+          "angularMomentumY": -0.2544548374550697
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": {
+      "energyInitial": 1.0914525333282163,
+      "angularMomentumY": -0.2544548374550697
+    }
+  },
+  "P08-1": {
+    "intent": "execute",
+    "modelId": "spherical_pendulum",
+    "changes": {
+      "tangentSpeed": 0.65,
+      "duration": 8
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "length": 1.3,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.42,
+          "azimuth": 0.3,
+          "radialSpeed": 0,
+          "tangentSpeed": 0.65
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.0125
+        },
+        "metrics": {
+          "minTilt": 0.17821990392052753,
+          "angularMomentumY": -0.3445575828353368
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "P08-2": {
+    "intent": "execute",
+    "modelId": "spherical_pendulum",
+    "changes": {
+      "length": 1.9
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "length": 1.9,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "initial": {
+          "tilt": 0.42,
+          "azimuth": 0.3,
+          "radialSpeed": 0,
+          "tangentSpeed": 0.65
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.0125
+        },
+        "metrics": {
+          "minTilt": 0.14736490728176355,
+          "angularMomentumY": -0.503584159528569
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": {
+      "minTilt": 0.17821990392052753,
+      "angularMomentumY": -0.3445575828353368
+    }
+  },
+  "I01-1": {
+    "intent": "execute",
+    "modelId": "spatial_incline",
+    "changes": {
+      "angle": 0.6632251157578452,
+      "roughness": 0.48,
+      "downSpeed": 1.15,
+      "crossSpeed": -1.6
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "angle": 0.6632251157578452,
+          "roughness": 0.48
+        },
+        "initial": {
+          "downSpeed": 1.15,
+          "crossSpeed": -1.6
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": 1,
+          "exitCross": -0.8000000000000008,
+          "exitTime": 0.7534357647377328,
+          "exitSpeed": 3.9102521678761137
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "I02-1": {
+    "intent": "execute",
+    "modelId": "spatial_incline",
+    "changes": {},
+    "comparison": [
+      "crossSpeed",
+      2.2
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "angle": 0.6632251157578452,
+          "roughness": 0.46
+        },
+        "initial": {
+          "downSpeed": 0.8,
+          "crossSpeed": 0.23
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": 0,
+          "exitTime": 0.9771127627424174,
+          "exitSpeed": 4.10573911385437
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "angle": 0.6632251157578452,
+          "roughness": 0.46
+        },
+        "initial": {
+          "downSpeed": 0.8,
+          "crossSpeed": 2.2
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": 1,
+          "exitTime": 0.46408469602694824,
+          "exitSpeed": 3.056931196693787
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "I03-1": {
+    "intent": "execute",
+    "modelId": "spatial_incline",
+    "changes": {},
+    "comparison": [
+      "roughness",
+      0.8
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "angle": 0.72,
+          "roughness": 0.4
+        },
+        "initial": {
+          "downSpeed": 0.6,
+          "crossSpeed": 0.24
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": 0,
+          "exitTime": 0.9282485736766465,
+          "exitSpeed": 4.562998884779478
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "angle": 0.72,
+          "roughness": 0.8
+        },
+        "initial": {
+          "downSpeed": 0.6,
+          "crossSpeed": 0.24
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": 0,
+          "exitTime": 1.2598764459936045,
+          "exitSpeed": 3.193255228116397
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "I04-1": {
+    "intent": "execute",
+    "modelId": "spatial_incline",
+    "changes": {},
+    "comparison": [
+      "angle",
+      0.6457718232379019
+    ],
+    "referenceRuns": [
+      {
+        "params": {
+          "angle": 0.4886921905584123,
+          "roughness": 0.6
+        },
+        "initial": {
+          "downSpeed": 0,
+          "crossSpeed": 0
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": null,
+          "exitTime": null,
+          "criticalAngle": 0.5404195002705842
+        },
+        "independentlyVerified": "PASS"
+      },
+      {
+        "params": {
+          "angle": 0.6457718232379019,
+          "roughness": 0.6
+        },
+        "initial": {
+          "downSpeed": 0,
+          "crossSpeed": 0
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": 0,
+          "exitTime": 1.4206719013540532,
+          "criticalAngle": 0.5404195002705842
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "I05-1": {
+    "intent": "execute",
+    "modelId": "spatial_incline",
+    "changes": {
+      "duration": 0.24
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "angle": 0.7,
+          "roughness": 0.35
+        },
+        "initial": {
+          "downSpeed": 0.65,
+          "crossSpeed": 1.05
+        },
+        "solver": {
+          "duration": 0.24,
+          "step": 0.01
+        },
+        "metrics": {
+          "finalCross": 0.21391723139453794,
+          "exitSpeed": null
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "I06-1": {
+    "intent": "unsupported"
+  },
+  "I07-1": {
+    "intent": "execute",
+    "modelId": "spatial_incline",
+    "changes": {
+      "crossSpeed": 0.3
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "angle": 0.6108652381980153,
+          "roughness": 0.4
+        },
+        "initial": {
+          "downSpeed": 0.65,
+          "crossSpeed": 0.3
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": 0,
+          "exitCross": 0.14229769472517695,
+          "exitTime": 1.031718201900858
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "I07-2": {
+    "intent": "execute",
+    "modelId": "spatial_incline",
+    "changes": {
+      "crossSpeed": 2.1
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "angle": 0.6108652381980153,
+          "roughness": 0.4
+        },
+        "initial": {
+          "downSpeed": 0.65,
+          "crossSpeed": 2.1
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": 1,
+          "exitTime": 0.4880552367146174
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": {
+      "sideExit": 0,
+      "exitTime": 1.031718201900858
+    }
+  },
+  "I08-1": {
+    "intent": "execute",
+    "modelId": "spatial_incline",
+    "changes": {
+      "crossSpeed": -1.15
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "angle": 0.6981317007977318,
+          "roughness": 0.43
+        },
+        "initial": {
+          "downSpeed": 0.9,
+          "crossSpeed": -1.15
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": 0,
+          "exitCross": -0.6335955514187062,
+          "exitSpeed": 4.493035569462747,
+          "exitTime": 0.880251153193276
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": null
+  },
+  "I08-2": {
+    "intent": "execute",
+    "modelId": "spatial_incline",
+    "changes": {
+      "angle": 0.8377580409572781
+    },
+    "comparison": null,
+    "referenceRuns": [
+      {
+        "params": {
+          "angle": 0.8377580409572781,
+          "roughness": 0.43
+        },
+        "initial": {
+          "downSpeed": 0.9,
+          "crossSpeed": -1.15
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "metrics": {
+          "sideExit": 0,
+          "exitTime": 0.790294936033115,
+          "exitSpeed": 5.144585206638344
+        },
+        "independentlyVerified": "PASS"
+      }
+    ],
+    "previousReference": {
+      "sideExit": 0,
+      "exitTime": 0.880251153193276,
+      "exitSpeed": 4.493035569462747
+    }
+  }
+}

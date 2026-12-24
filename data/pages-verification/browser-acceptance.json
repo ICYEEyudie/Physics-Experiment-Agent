@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "browser": "160.0.8195.19",
+  "testedPrefix": "/physics-experiment-agent/",
+  "tests": [
+    "spatial_projectile: deep link, both WebGL scenes, scrubber, independent verification, JSON and CSV",
+    "spatial_springs: deep link, both WebGL scenes, scrubber, independent verification, JSON and CSV",
+    "spherical_pendulum: deep link, both WebGL scenes, scrubber, independent verification, JSON and CSV",
+    "spatial_incline: deep link, both WebGL scenes, scrubber, independent verification, JSON and CSV",
+    "Navigation stayed under the GitHub Pages project prefix, with zero backend requests"
+  ],
+  "errors": [],
+  "prohibited": []
+}

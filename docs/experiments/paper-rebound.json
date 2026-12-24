@@ -1,0 +1,104 @@
+{
+  "config": {
+    "selected": "spatial_projectile",
+    "comparison": null,
+    "specs": {
+      "spatial_projectile": {
+        "id": "spatial40-f03",
+        "question": "3D fall and rebound",
+        "model": {
+          "id": "spatial_projectile",
+          "version": "1.0.0"
+        },
+        "parameters": {
+          "mass": 1,
+          "gravity": 9.81,
+          "restitution": 0.6,
+          "sleepSpeed": 0.05,
+          "ax": 1.4
+        },
+        "units": {
+          "duration": "s",
+          "step": "s",
+          "height": "m",
+          "velocity": "m/s",
+          "mass": "kg",
+          "gravity": "m/s²",
+          "restitution": "1",
+          "sleepSpeed": "m/s",
+          "vx": "m/s",
+          "ax": "m/s²",
+          "vz": "m/s"
+        },
+        "initial": {
+          "height": 1.8,
+          "velocity": 2.1,
+          "vx": -1.5,
+          "vz": 0.9
+        },
+        "solver": {
+          "duration": 3,
+          "step": 0.01
+        },
+        "boundary": [
+          "Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration."
+        ],
+        "assumptions": [
+          "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0.",
+          "Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound.",
+          "Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff."
+        ],
+        "goals": [
+          "Compare vertical bounce, horizontal range and the direction of the impact point."
+        ],
+        "measurements": [
+          "impactTime",
+          "firstBounceHeight",
+          "impactCount",
+          "energyLoss",
+          "cutoffLoss",
+          "impactX",
+          "impactZ",
+          "impactRange",
+          "finalRange"
+        ]
+      }
+    },
+    "control": {
+      "key": "ax",
+      "value": 0,
+      "id": "eeb01629-eb1d-4861-89e1-a5456140d1e7"
+    }
+  },
+  "evidence": {
+    "itemId": "F03-1",
+    "archivedRunIds": [
+      "4c71cc5e-1234-449f-9922-d2fb370a1940",
+      "2e9ff2ea-8b1f-4367-9094-6ebfe18c069f"
+    ],
+    "summary": [
+      {
+        "impactTime": 0.8565602951348216,
+        "firstBounceHeight": 0.7289174311926605,
+        "impactCount": 10,
+        "cutoffLoss": 0.0007262227509497087,
+        "energyLoss": 19.863000000000003,
+        "impactX": -0.7712535652612156,
+        "impactZ": 0.7709042656213394,
+        "impactRange": 1.0904702878489227,
+        "finalRange": 3.24499614791759
+      },
+      {
+        "impactTime": 0.8565602951348216,
+        "firstBounceHeight": 0.7289174311926605,
+        "impactCount": 10,
+        "cutoffLoss": 0.0007262227509497087,
+        "energyLoss": 19.863000000000003,
+        "impactX": -1.2848404427022324,
+        "impactZ": 0.7709042656213394,
+        "impactRange": 1.4983685627896912,
+        "finalRange": 5.247856705360771
+      }
+    ]
+  }
+}

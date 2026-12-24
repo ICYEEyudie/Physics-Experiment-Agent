@@ -1,0 +1,69 @@
+{
+  "questions": 40,
+  "pairedQuestions": 40,
+  "sessions": 32,
+  "languages": {
+    "en": 20,
+    "zh": 20
+  },
+  "methods": {
+    "A": {
+      "records": 40,
+      "answers": 30,
+      "statuses": {
+        "ANSWERED": 30,
+        "FAILED": 10
+      },
+      "calls": 40,
+      "callsWithTokenUsage": 34,
+      "totalTokens": 59702,
+      "meanApiWaitingSeconds": 18.81865,
+      "apiErrors": {
+        "TIMEOUT": 6,
+        "UPSTREAM_RESPONSE": 4
+      },
+      "responseModelIds": [
+        "gpt-5.5"
+      ]
+    },
+    "B": {
+      "records": 40,
+      "answers": 39,
+      "statuses": {
+        "VERIFIED": 35,
+        "FAILED": 1,
+        "REJECTED": 1,
+        "MODEL_GENERATION_REQUIRED": 3
+      },
+      "calls": 75,
+      "callsWithTokenUsage": 75,
+      "totalTokens": 347495,
+      "meanApiWaitingSeconds": 12.143275,
+      "apiErrors": {},
+      "responseModelIds": [
+        "gpt-5.5"
+      ]
+    }
+  },
+  "structuredEngineering": {
+    "plan_schema_pass": 40,
+    "plan_schema_fail": 0,
+    "verified_result": 35,
+    "generated_trajectories": 45,
+    "verified_trajectories": 45,
+    "execution_task_count": 36,
+    "verified_requested_batch": 35,
+    "verified_requested_batch_with_answer": 35,
+    "non_execution_task_count": 4,
+    "appropriate_non_execution_status": 4
+  },
+  "failures": [
+    {
+      "itemId": "F02-1",
+      "status": "FAILED",
+      "error": "PHYSICS_VALIDATION: Unknown observable impactX for Ideal free fall.",
+      "requestedConfigurationVerified": false
+    }
+  ],
+  "semanticStatus": "AWAITING_EXTERNAL_SCORING"
+}

@@ -1,0 +1,102 @@
+{
+  "design": {
+    "id": "mass-independent-fall",
+    "question": "为什么不同质量的小球会同时落地？",
+    "goal": "控制高度、初速度和重力，只改变质量，测量两次首次接地时间。",
+    "modelId": "ideal_free_fall",
+    "law": "在匀强重力且没有空气阻力的假设下，质量不出现在加速度方程中。",
+    "equations": [
+      "dy/dt = v",
+      "dv/dt = -g"
+    ],
+    "assumptions": [
+      "Ignore air drag",
+      "Uniform terrestrial gravity"
+    ],
+    "boundary": [
+      "Event at y = 0 terminates the experiment"
+    ],
+    "controls": [
+      "height",
+      "velocity",
+      "gravity",
+      "duration",
+      "step"
+    ],
+    "baseValues": {
+      "height": 20,
+      "velocity": 0,
+      "gravity": 9.81,
+      "mass": 1
+    },
+    "observables": [
+      "impactTime"
+    ],
+    "comparison": {
+      "field": "mass",
+      "value": 10,
+      "metric": "impactTime",
+      "expectation": "equal",
+      "tolerance": 1e-10
+    },
+    "acceptance": [
+      "Both independent analytic reports pass",
+      "First contact times agree within 1e-10 s"
+    ]
+  },
+  "config": {
+    "selected": "ideal_free_fall",
+    "comparison": null,
+    "specs": {
+      "ideal_free_fall": {
+        "id": "4d1b1475-2392-4f68-9d0c-4875b902b726",
+        "question": "为什么不同质量的小球会同时落地？",
+        "model": {
+          "id": "ideal_free_fall",
+          "version": "1.0.0"
+        },
+        "parameters": {
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "units": {
+          "duration": "s",
+          "step": "s",
+          "height": "m",
+          "velocity": "m/s",
+          "mass": "kg",
+          "gravity": "m/s²"
+        },
+        "initial": {
+          "height": 20,
+          "velocity": 0
+        },
+        "solver": {
+          "duration": 9,
+          "step": 0.01
+        },
+        "boundary": [
+          "Rigid horizontal ground at zero height",
+          "Terminate at first contact"
+        ],
+        "assumptions": [
+          "Uniform vertical gravity",
+          "No air drag",
+          "Height measures clearance beneath the ball"
+        ],
+        "goals": [
+          "控制高度、初速度和重力，只改变质量，测量两次首次接地时间。",
+          "Relate the trajectory and energy to the initial conditions"
+        ],
+        "measurements": [
+          "impactTime"
+        ]
+      }
+    },
+    "control": {
+      "key": "mass",
+      "value": 10,
+      "id": "35e2fc21-598c-4d32-8a44-6d7bf15fa70b"
+    }
+  }
+}

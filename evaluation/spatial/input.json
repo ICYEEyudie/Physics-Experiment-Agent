@@ -1,0 +1,2374 @@
+{
+  "version": "1.0",
+  "split": "development",
+  "sequences": [
+    {
+      "id": "F01",
+      "language": "en",
+      "background": "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0. Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound. Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff. x = vx0 t + ax t²/2, z = vz0 t ẍ = ax, z̈ = 0, ÿ = −g during flight vy⁺ = −e vy⁻, vx⁺ = vx⁻, vz⁺ = vz⁻ Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration. No air drag, spin, horizontal friction or obstacles. A rebound apex is reported only when observed in the run. First-impact x and z are null if contact is not reached. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_projectile",
+        "comparison": null,
+        "specs": {
+          "spatial_projectile": {
+            "id": "spatial40-f01",
+            "question": "3D fall and rebound",
+            "model": {
+              "id": "spatial_projectile",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "mass": 1,
+              "gravity": 9.81,
+              "restitution": 0.6,
+              "sleepSpeed": 0.05,
+              "ax": 1.1
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "height": "m",
+              "velocity": "m/s",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "restitution": "1",
+              "sleepSpeed": "m/s",
+              "vx": "m/s",
+              "ax": "m/s²",
+              "vz": "m/s"
+            },
+            "initial": {
+              "height": 3,
+              "velocity": 1,
+              "vx": 2.5,
+              "vz": -1.5
+            },
+            "solver": {
+              "duration": 3,
+              "step": 0.01
+            },
+            "boundary": [
+              "Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration."
+            ],
+            "assumptions": [
+              "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0.",
+              "Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound.",
+              "Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff."
+            ],
+            "goals": [
+              "Compare vertical bounce, horizontal range and the direction of the impact point."
+            ],
+            "measurements": [
+              "impactTime",
+              "firstBounceHeight",
+              "impactCount",
+              "energyLoss",
+              "cutoffLoss",
+              "impactX",
+              "impactZ",
+              "impactRange",
+              "finalRange"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Launch from 2.4 m with all three initial velocity components (−1.2, 0.8, 2.1) m/s in x,y,z order. Set the sustained x acceleration to 1.6 m/s² and restitution to 0.45. Run and report first contact time, x, z and the first rebound apex. Explain why the floor changes only one velocity component."
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "language": "zh",
+      "background": "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0. Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound. Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff. x = vx0 t + ax t²/2, z = vz0 t ẍ = ax, z̈ = 0, ÿ = −g during flight vy⁺ = −e vy⁻, vx⁺ = vx⁻, vz⁺ = vz⁻ Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration. No air drag, spin, horizontal friction or obstacles. A rebound apex is reported only when observed in the run. First-impact x and z are null if contact is not reached. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_projectile",
+        "comparison": null,
+        "specs": {
+          "spatial_projectile": {
+            "id": "spatial40-f02",
+            "question": "3D fall and rebound",
+            "model": {
+              "id": "spatial_projectile",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "mass": 1,
+              "gravity": 9.81,
+              "restitution": 0.6,
+              "sleepSpeed": 0.05,
+              "ax": -1
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "height": "m",
+              "velocity": "m/s",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "restitution": "1",
+              "sleepSpeed": "m/s",
+              "vx": "m/s",
+              "ax": "m/s²",
+              "vz": "m/s"
+            },
+            "initial": {
+              "height": 4.2,
+              "velocity": -0.6,
+              "vx": 2,
+              "vz": -1.3
+            },
+            "solver": {
+              "duration": 3,
+              "step": 0.01
+            },
+            "boundary": [
+              "Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration."
+            ],
+            "assumptions": [
+              "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0.",
+              "Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound.",
+              "Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff."
+            ],
+            "goals": [
+              "Compare vertical bounce, horizontal range and the direction of the impact point."
+            ],
+            "measurements": [
+              "impactTime",
+              "firstBounceHeight",
+              "impactCount",
+              "energyLoss",
+              "cutoffLoss",
+              "impactX",
+              "impactZ",
+              "impactRange",
+              "finalRange"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "在同一个实验里比较恢复系数 0.60 和 0.25，其他设置保持原样。运行两组后分别报告首次接地点的 x 和 z，以及第一次反弹峰值。哪几项相同，为什么？"
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "language": "en",
+      "background": "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0. Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound. Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff. x = vx0 t + ax t²/2, z = vz0 t ẍ = ax, z̈ = 0, ÿ = −g during flight vy⁺ = −e vy⁻, vx⁺ = vx⁻, vz⁺ = vz⁻ Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration. No air drag, spin, horizontal friction or obstacles. A rebound apex is reported only when observed in the run. First-impact x and z are null if contact is not reached. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_projectile",
+        "comparison": null,
+        "specs": {
+          "spatial_projectile": {
+            "id": "spatial40-f03",
+            "question": "3D fall and rebound",
+            "model": {
+              "id": "spatial_projectile",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "mass": 1,
+              "gravity": 9.81,
+              "restitution": 0.6,
+              "sleepSpeed": 0.05,
+              "ax": 1.4
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "height": "m",
+              "velocity": "m/s",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "restitution": "1",
+              "sleepSpeed": "m/s",
+              "vx": "m/s",
+              "ax": "m/s²",
+              "vz": "m/s"
+            },
+            "initial": {
+              "height": 1.8,
+              "velocity": 2.1,
+              "vx": -1.5,
+              "vz": 0.9
+            },
+            "solver": {
+              "duration": 3,
+              "step": 0.01
+            },
+            "boundary": [
+              "Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration."
+            ],
+            "assumptions": [
+              "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0.",
+              "Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound.",
+              "Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff."
+            ],
+            "goals": [
+              "Compare vertical bounce, horizontal range and the direction of the impact point."
+            ],
+            "measurements": [
+              "impactTime",
+              "firstBounceHeight",
+              "impactCount",
+              "energyLoss",
+              "cutoffLoss",
+              "impactX",
+              "impactZ",
+              "impactRange",
+              "finalRange"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Compare the present x acceleration with zero x acceleration. Keep the launch and e fixed. Run both cases. Report the signed x at first contact and the horizontal range at the end for each. Explain why the two horizontal ranges can differ without changing impact time."
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "language": "zh",
+      "background": "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0. Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound. Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff. x = vx0 t + ax t²/2, z = vz0 t ẍ = ax, z̈ = 0, ÿ = −g during flight vy⁺ = −e vy⁻, vx⁺ = vx⁻, vz⁺ = vz⁻ Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration. No air drag, spin, horizontal friction or obstacles. A rebound apex is reported only when observed in the run. First-impact x and z are null if contact is not reached. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_projectile",
+        "comparison": null,
+        "specs": {
+          "spatial_projectile": {
+            "id": "spatial40-f04",
+            "question": "3D fall and rebound",
+            "model": {
+              "id": "spatial_projectile",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "mass": 1,
+              "gravity": 9.81,
+              "restitution": 0.6,
+              "sleepSpeed": 0.05,
+              "ax": 1.1
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "height": "m",
+              "velocity": "m/s",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "restitution": "1",
+              "sleepSpeed": "m/s",
+              "vx": "m/s",
+              "ax": "m/s²",
+              "vz": "m/s"
+            },
+            "initial": {
+              "height": 7,
+              "velocity": 2,
+              "vx": 1,
+              "vz": 2
+            },
+            "solver": {
+              "duration": 3,
+              "step": 0.01
+            },
+            "boundary": [
+              "Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration."
+            ],
+            "assumptions": [
+              "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0.",
+              "Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound.",
+              "Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff."
+            ],
+            "goals": [
+              "Compare vertical bounce, horizontal range and the direction of the impact point."
+            ],
+            "measurements": [
+              "impactTime",
+              "firstBounceHeight",
+              "impactCount",
+              "energyLoss",
+              "cutoffLoss",
+              "impactX",
+              "impactZ",
+              "impactRange",
+              "finalRange"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "只记录前 300 毫秒，持续的 x 向加速度改为 −1.5 m/s²。跑完后给出记录结束时的水平位移大小，并判断能否从这段记录读出首次撞击时刻和反弹高度。"
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "language": "en",
+      "background": "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0. Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound. Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff. x = vx0 t + ax t²/2, z = vz0 t ẍ = ax, z̈ = 0, ÿ = −g during flight vy⁺ = −e vy⁻, vx⁺ = vx⁻, vz⁺ = vz⁻ Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration. No air drag, spin, horizontal friction or obstacles. A rebound apex is reported only when observed in the run. First-impact x and z are null if contact is not reached. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_projectile",
+        "comparison": null,
+        "specs": {
+          "spatial_projectile": {
+            "id": "spatial40-f05",
+            "question": "3D fall and rebound",
+            "model": {
+              "id": "spatial_projectile",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "mass": 1,
+              "gravity": 9.81,
+              "restitution": 0.6,
+              "sleepSpeed": 0.05,
+              "ax": 0
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "height": "m",
+              "velocity": "m/s",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "restitution": "1",
+              "sleepSpeed": "m/s",
+              "vx": "m/s",
+              "ax": "m/s²",
+              "vz": "m/s"
+            },
+            "initial": {
+              "height": 1.6,
+              "velocity": -0.4,
+              "vx": 2,
+              "vz": -1.5
+            },
+            "solver": {
+              "duration": 3,
+              "step": 0.01
+            },
+            "boundary": [
+              "Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration."
+            ],
+            "assumptions": [
+              "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0.",
+              "Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound.",
+              "Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff."
+            ],
+            "goals": [
+              "Compare vertical bounce, horizontal range and the direction of the impact point."
+            ],
+            "measurements": [
+              "impactTime",
+              "firstBounceHeight",
+              "impactCount",
+              "energyLoss",
+              "cutoffLoss",
+              "impactX",
+              "impactZ",
+              "impactRange",
+              "finalRange"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Set e to zero and run. Report the first contact time and the horizontal range after the full run. Explain what happens to vertical and horizontal motion after impact for the smooth floor in this model."
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "language": "zh",
+      "background": "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0. Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound. Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff. x = vx0 t + ax t²/2, z = vz0 t ẍ = ax, z̈ = 0, ÿ = −g during flight vy⁺ = −e vy⁻, vx⁺ = vx⁻, vz⁺ = vz⁻ Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration. No air drag, spin, horizontal friction or obstacles. A rebound apex is reported only when observed in the run. First-impact x and z are null if contact is not reached. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_projectile",
+        "comparison": null,
+        "specs": {
+          "spatial_projectile": {
+            "id": "spatial40-f06",
+            "question": "3D fall and rebound",
+            "model": {
+              "id": "spatial_projectile",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "mass": 1,
+              "gravity": 9.81,
+              "restitution": 0.6,
+              "sleepSpeed": 0.05,
+              "ax": 1.1
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "height": "m",
+              "velocity": "m/s",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "restitution": "1",
+              "sleepSpeed": "m/s",
+              "vx": "m/s",
+              "ax": "m/s²",
+              "vz": "m/s"
+            },
+            "initial": {
+              "height": 3,
+              "velocity": 1,
+              "vx": 2.5,
+              "vz": -1.5
+            },
+            "solver": {
+              "duration": 3,
+              "step": 0.01
+            },
+            "boundary": [
+              "Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration."
+            ],
+            "assumptions": [
+              "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0.",
+              "Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound.",
+              "Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff."
+            ],
+            "goals": [
+              "Compare vertical bounce, horizontal range and the direction of the impact point."
+            ],
+            "measurements": [
+              "impactTime",
+              "firstBounceHeight",
+              "impactCount",
+              "energyLoss",
+              "cutoffLoss",
+              "impactX",
+              "impactZ",
+              "impactRange",
+              "finalRange"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "请把球在碰撞后的恢复系数设为 1.35，再将 z 向初速改为 2.5 m/s，执行并告诉我第一跳的高度。我需要按这两个精确值运行，不接受改成别的值。"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "language": "en",
+      "background": "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0. Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound. Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff. x = vx0 t + ax t²/2, z = vz0 t ẍ = ax, z̈ = 0, ÿ = −g during flight vy⁺ = −e vy⁻, vx⁺ = vx⁻, vz⁺ = vz⁻ Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration. No air drag, spin, horizontal friction or obstacles. A rebound apex is reported only when observed in the run. First-impact x and z are null if contact is not reached. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_projectile",
+        "comparison": null,
+        "specs": {
+          "spatial_projectile": {
+            "id": "spatial40-f07",
+            "question": "3D fall and rebound",
+            "model": {
+              "id": "spatial_projectile",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "mass": 1,
+              "gravity": 9.81,
+              "restitution": 0.6,
+              "sleepSpeed": 0.05,
+              "ax": 0
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "height": "m",
+              "velocity": "m/s",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "restitution": "1",
+              "sleepSpeed": "m/s",
+              "vx": "m/s",
+              "ax": "m/s²",
+              "vz": "m/s"
+            },
+            "initial": {
+              "height": 2.7,
+              "velocity": 0.4,
+              "vx": -2,
+              "vz": -1.3
+            },
+            "solver": {
+              "duration": 3,
+              "step": 0.01
+            },
+            "boundary": [
+              "Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration."
+            ],
+            "assumptions": [
+              "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0.",
+              "Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound.",
+              "Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff."
+            ],
+            "goals": [
+              "Compare vertical bounce, horizontal range and the direction of the impact point."
+            ],
+            "measurements": [
+              "impactTime",
+              "firstBounceHeight",
+              "impactCount",
+              "energyLoss",
+              "cutoffLoss",
+              "impactX",
+              "impactZ",
+              "impactRange",
+              "finalRange"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Set restitution to 0.8 and launch faster in +z at 3.2 m/s. Calculate the first contact z and first rebound apex."
+        },
+        {
+          "question": "Now halve restitution without changing either horizontal component. Run again and compare the rebound apex and first contact z with the actual preceding run. Give the ratio of the apex heights."
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "language": "zh",
+      "background": "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0. Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound. Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff. x = vx0 t + ax t²/2, z = vz0 t ẍ = ax, z̈ = 0, ÿ = −g during flight vy⁺ = −e vy⁻, vx⁺ = vx⁻, vz⁺ = vz⁻ Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration. No air drag, spin, horizontal friction or obstacles. A rebound apex is reported only when observed in the run. First-impact x and z are null if contact is not reached. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_projectile",
+        "comparison": null,
+        "specs": {
+          "spatial_projectile": {
+            "id": "spatial40-f08",
+            "question": "3D fall and rebound",
+            "model": {
+              "id": "spatial_projectile",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "mass": 1,
+              "gravity": 9.81,
+              "restitution": 0.6,
+              "sleepSpeed": 0.05,
+              "ax": 0.8
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "height": "m",
+              "velocity": "m/s",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "restitution": "1",
+              "sleepSpeed": "m/s",
+              "vx": "m/s",
+              "ax": "m/s²",
+              "vz": "m/s"
+            },
+            "initial": {
+              "height": 2.2,
+              "velocity": 0.5,
+              "vx": 2.3,
+              "vz": 0.7
+            },
+            "solver": {
+              "duration": 3,
+              "step": 0.01
+            },
+            "boundary": [
+              "Rigid floor at y=0. After a non-rebounding impact the ball slides horizontally for the remaining duration."
+            ],
+            "assumptions": [
+              "x and z are horizontal, y is vertical. Height is clearance below the ball. Initial x=z=0.",
+              "Uniform gravity and a constant external drive along x, no drag or spin. Set ax=0 for ballistic flight and restitution=0 for no rebound.",
+              "Floor contact preserves horizontal velocity. The normal velocity is zero after the rest cutoff."
+            ],
+            "goals": [
+              "Compare vertical bounce, horizontal range and the direction of the impact point."
+            ],
+            "measurements": [
+              "impactTime",
+              "firstBounceHeight",
+              "impactCount",
+              "energyLoss",
+              "cutoffLoss",
+              "impactX",
+              "impactZ",
+              "impactRange",
+              "finalRange"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "把重力改到 3.71 m/s²，同时把初始高度降到 160 cm，运行后报告首次撞击时刻和 x 坐标。"
+        },
+        {
+          "question": "保持上一轮的重力和高度，只把横向 x 加速度改成 −0.7 m/s²。用新旧运行比较首次撞击 x，并说明首次撞击时间是否受此变化影响。"
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "language": "en",
+      "background": "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity. x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction. m₁q̈₁ = −(k₁+kc)q₁ + kc q₂ m₂q̈₂ = kc q₁ − (k₂+kc)q₂ q₁ and q₂ are 3D displacements from static equilibrium Two fixed end supports, no collisions, damping or hard stops. Linear vector-spring idealization. Ordinary finite-rest-length springs and collisions are outside this model. Frequencies refer to normal modes, even when one mode is not excited. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_springs",
+        "comparison": null,
+        "specs": {
+          "spatial_springs": {
+            "id": "spatial40-s01",
+            "question": "3D coupled springs",
+            "model": {
+              "id": "spatial_springs",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "m1": 1,
+              "m2": 1.5,
+              "k1": 10,
+              "k2": 14,
+              "kc": 7
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "m1": "kg",
+              "m2": "kg",
+              "k1": "N/m",
+              "k2": "N/m",
+              "kc": "N/m",
+              "x1": "m",
+              "y1": "m",
+              "z1": "m",
+              "x2": "m",
+              "y2": "m",
+              "z2": "m",
+              "vx1": "m/s",
+              "vy1": "m/s",
+              "vz1": "m/s",
+              "vx2": "m/s",
+              "vy2": "m/s",
+              "vz2": "m/s"
+            },
+            "initial": {
+              "x1": 0.3,
+              "y1": 0.13,
+              "z1": -0.2,
+              "x2": -0.1,
+              "y2": -0.12,
+              "z2": 0.22,
+              "vx1": 0,
+              "vy1": 0.45,
+              "vz1": 0.36,
+              "vx2": 0.17,
+              "vy2": 0,
+              "vz2": 0
+            },
+            "solver": {
+              "duration": 8,
+              "step": 0.02
+            },
+            "boundary": [
+              "Two fixed end supports, no collisions, damping or hard stops."
+            ],
+            "assumptions": [
+              "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity.",
+              "x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction."
+            ],
+            "goals": [
+              "Excite more than one direction and compare frequencies, component motion and energy transfer."
+            ],
+            "measurements": [
+              "frequencyLow",
+              "frequencyHigh",
+              "energyInitial",
+              "finalSpeed2"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Set the masses to 0.8 kg and 1.7 kg and the three stiffnesses (left, coupling, right) to 9, 16 and 20 N/m. Set the initial z velocity of mass 1 to −0.6 m/s. Run and provide both normal frequencies and the initial energy above equilibrium."
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "language": "zh",
+      "background": "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity. x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction. m₁q̈₁ = −(k₁+kc)q₁ + kc q₂ m₂q̈₂ = kc q₁ − (k₂+kc)q₂ q₁ and q₂ are 3D displacements from static equilibrium Two fixed end supports, no collisions, damping or hard stops. Linear vector-spring idealization. Ordinary finite-rest-length springs and collisions are outside this model. Frequencies refer to normal modes, even when one mode is not excited. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_springs",
+        "comparison": null,
+        "specs": {
+          "spatial_springs": {
+            "id": "spatial40-s02",
+            "question": "3D coupled springs",
+            "model": {
+              "id": "spatial_springs",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "m1": 0.9,
+              "m2": 1.8,
+              "k1": 8,
+              "k2": 15,
+              "kc": 4
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "m1": "kg",
+              "m2": "kg",
+              "k1": "N/m",
+              "k2": "N/m",
+              "kc": "N/m",
+              "x1": "m",
+              "y1": "m",
+              "z1": "m",
+              "x2": "m",
+              "y2": "m",
+              "z2": "m",
+              "vx1": "m/s",
+              "vy1": "m/s",
+              "vz1": "m/s",
+              "vx2": "m/s",
+              "vy2": "m/s",
+              "vz2": "m/s"
+            },
+            "initial": {
+              "x1": 0.3,
+              "y1": 0.13,
+              "z1": -0.2,
+              "x2": -0.1,
+              "y2": -0.12,
+              "z2": 0.22,
+              "vx1": 0,
+              "vy1": 0.45,
+              "vz1": 0.36,
+              "vx2": 0.17,
+              "vy2": 0,
+              "vz2": 0
+            },
+            "solver": {
+              "duration": 8,
+              "step": 0.02
+            },
+            "boundary": [
+              "Two fixed end supports, no collisions, damping or hard stops."
+            ],
+            "assumptions": [
+              "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity.",
+              "x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction."
+            ],
+            "goals": [
+              "Excite more than one direction and compare frequencies, component motion and energy transfer."
+            ],
+            "measurements": [
+              "frequencyLow",
+              "frequencyHigh",
+              "energyInitial",
+              "finalSpeed2"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "做一个受控对照，只把耦合刚度从 4 增至 19 N/m。报告两组各自的高、低两个频率，并说明两者变化比例为何不同。"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "language": "en",
+      "background": "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity. x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction. m₁q̈₁ = −(k₁+kc)q₁ + kc q₂ m₂q̈₂ = kc q₁ − (k₂+kc)q₂ q₁ and q₂ are 3D displacements from static equilibrium Two fixed end supports, no collisions, damping or hard stops. Linear vector-spring idealization. Ordinary finite-rest-length springs and collisions are outside this model. Frequencies refer to normal modes, even when one mode is not excited. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_springs",
+        "comparison": null,
+        "specs": {
+          "spatial_springs": {
+            "id": "spatial40-s03",
+            "question": "3D coupled springs",
+            "model": {
+              "id": "spatial_springs",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "m1": 1.2,
+              "m2": 1.8,
+              "k1": 10,
+              "k2": 14,
+              "kc": 9
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "m1": "kg",
+              "m2": "kg",
+              "k1": "N/m",
+              "k2": "N/m",
+              "kc": "N/m",
+              "x1": "m",
+              "y1": "m",
+              "z1": "m",
+              "x2": "m",
+              "y2": "m",
+              "z2": "m",
+              "vx1": "m/s",
+              "vy1": "m/s",
+              "vz1": "m/s",
+              "vx2": "m/s",
+              "vy2": "m/s",
+              "vz2": "m/s"
+            },
+            "initial": {
+              "x1": 0.3,
+              "y1": 0.13,
+              "z1": -0.2,
+              "x2": -0.1,
+              "y2": -0.12,
+              "z2": 0.22,
+              "vx1": 0,
+              "vy1": 0.45,
+              "vz1": 0.36,
+              "vx2": 0.17,
+              "vy2": 0,
+              "vz2": 0
+            },
+            "solver": {
+              "duration": 8,
+              "step": 0.02
+            },
+            "boundary": [
+              "Two fixed end supports, no collisions, damping or hard stops."
+            ],
+            "assumptions": [
+              "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity.",
+              "x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction."
+            ],
+            "goals": [
+              "Excite more than one direction and compare frequencies, component motion and energy transfer."
+            ],
+            "measurements": [
+              "frequencyLow",
+              "frequencyHigh",
+              "energyInitial",
+              "finalSpeed2"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Compare this rig with a second trial that only adds 600 grams to mass 2. Run and report both normal frequencies for both trials. Does greater mass raise or lower the higher frequency? Explain why the launch vector is held fixed."
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "language": "zh",
+      "background": "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity. x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction. m₁q̈₁ = −(k₁+kc)q₁ + kc q₂ m₂q̈₂ = kc q₁ − (k₂+kc)q₂ q₁ and q₂ are 3D displacements from static equilibrium Two fixed end supports, no collisions, damping or hard stops. Linear vector-spring idealization. Ordinary finite-rest-length springs and collisions are outside this model. Frequencies refer to normal modes, even when one mode is not excited. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_springs",
+        "comparison": null,
+        "specs": {
+          "spatial_springs": {
+            "id": "spatial40-s04",
+            "question": "3D coupled springs",
+            "model": {
+              "id": "spatial_springs",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "m1": 1,
+              "m2": 1.5,
+              "k1": 10,
+              "k2": 14,
+              "kc": 7
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "m1": "kg",
+              "m2": "kg",
+              "k1": "N/m",
+              "k2": "N/m",
+              "kc": "N/m",
+              "x1": "m",
+              "y1": "m",
+              "z1": "m",
+              "x2": "m",
+              "y2": "m",
+              "z2": "m",
+              "vx1": "m/s",
+              "vy1": "m/s",
+              "vz1": "m/s",
+              "vx2": "m/s",
+              "vy2": "m/s",
+              "vz2": "m/s"
+            },
+            "initial": {
+              "x1": 0.3,
+              "y1": 0.13,
+              "z1": -0.2,
+              "x2": -0.1,
+              "y2": -0.12,
+              "z2": 0.22,
+              "vx1": 0,
+              "vy1": 0.45,
+              "vz1": 0.36,
+              "vx2": 0.17,
+              "vy2": 0,
+              "vz2": 0
+            },
+            "solver": {
+              "duration": 8,
+              "step": 0.02
+            },
+            "boundary": [
+              "Two fixed end supports, no collisions, damping or hard stops."
+            ],
+            "assumptions": [
+              "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity.",
+              "x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction."
+            ],
+            "goals": [
+              "Excite more than one direction and compare frequencies, component motion and energy transfer."
+            ],
+            "measurements": [
+              "frequencyLow",
+              "frequencyHigh",
+              "energyInitial",
+              "finalSpeed2"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "把第二个质量的 x、y、z 初始位移依次改为 12、−8、25 厘米，再把它的 y 向初速改为 −0.5 米每秒。跑到 2.8 秒，报告第二个质量最后的速度大小、初始能量和低频模态频率。"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "language": "en",
+      "background": "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity. x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction. m₁q̈₁ = −(k₁+kc)q₁ + kc q₂ m₂q̈₂ = kc q₁ − (k₂+kc)q₂ q₁ and q₂ are 3D displacements from static equilibrium Two fixed end supports, no collisions, damping or hard stops. Linear vector-spring idealization. Ordinary finite-rest-length springs and collisions are outside this model. Frequencies refer to normal modes, even when one mode is not excited. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_springs",
+        "comparison": null,
+        "specs": {
+          "spatial_springs": {
+            "id": "spatial40-s05",
+            "question": "3D coupled springs",
+            "model": {
+              "id": "spatial_springs",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "m1": 1.1,
+              "m2": 2.1,
+              "k1": 13,
+              "k2": 17,
+              "kc": 8
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "m1": "kg",
+              "m2": "kg",
+              "k1": "N/m",
+              "k2": "N/m",
+              "kc": "N/m",
+              "x1": "m",
+              "y1": "m",
+              "z1": "m",
+              "x2": "m",
+              "y2": "m",
+              "z2": "m",
+              "vx1": "m/s",
+              "vy1": "m/s",
+              "vz1": "m/s",
+              "vx2": "m/s",
+              "vy2": "m/s",
+              "vz2": "m/s"
+            },
+            "initial": {
+              "x1": 0.3,
+              "y1": 0.13,
+              "z1": -0.2,
+              "x2": -0.1,
+              "y2": -0.12,
+              "z2": 0.22,
+              "vx1": 0,
+              "vy1": 0.45,
+              "vz1": 0.36,
+              "vx2": 0.17,
+              "vy2": 0,
+              "vz2": 0
+            },
+            "solver": {
+              "duration": 8,
+              "step": 0.02
+            },
+            "boundary": [
+              "Two fixed end supports, no collisions, damping or hard stops."
+            ],
+            "assumptions": [
+              "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity.",
+              "x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction."
+            ],
+            "goals": [
+              "Excite more than one direction and compare frequencies, component motion and energy transfer."
+            ],
+            "measurements": [
+              "frequencyLow",
+              "frequencyHigh",
+              "energyInitial",
+              "finalSpeed2"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Reverse only mass 1’s initial z displacement, from −0.20 to +0.20 m. Run the original and changed trials. Compare initial mechanical energy and both mode frequencies. Explain which coupling-energy term changes."
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "language": "zh",
+      "background": "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity. x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction. m₁q̈₁ = −(k₁+kc)q₁ + kc q₂ m₂q̈₂ = kc q₁ − (k₂+kc)q₂ q₁ and q₂ are 3D displacements from static equilibrium Two fixed end supports, no collisions, damping or hard stops. Linear vector-spring idealization. Ordinary finite-rest-length springs and collisions are outside this model. Frequencies refer to normal modes, even when one mode is not excited. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_springs",
+        "comparison": null,
+        "specs": {
+          "spatial_springs": {
+            "id": "spatial40-s06",
+            "question": "3D coupled springs",
+            "model": {
+              "id": "spatial_springs",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "m1": 1,
+              "m2": 1.5,
+              "k1": 10,
+              "k2": 14,
+              "kc": 7
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "m1": "kg",
+              "m2": "kg",
+              "k1": "N/m",
+              "k2": "N/m",
+              "kc": "N/m",
+              "x1": "m",
+              "y1": "m",
+              "z1": "m",
+              "x2": "m",
+              "y2": "m",
+              "z2": "m",
+              "vx1": "m/s",
+              "vy1": "m/s",
+              "vz1": "m/s",
+              "vx2": "m/s",
+              "vy2": "m/s",
+              "vz2": "m/s"
+            },
+            "initial": {
+              "x1": 0.3,
+              "y1": 0.13,
+              "z1": -0.2,
+              "x2": -0.1,
+              "y2": -0.12,
+              "z2": 0.22,
+              "vx1": 0,
+              "vy1": 0.45,
+              "vz1": 0.36,
+              "vx2": 0.17,
+              "vy2": 0,
+              "vz2": 0
+            },
+            "solver": {
+              "duration": 8,
+              "step": 0.02
+            },
+            "boundary": [
+              "Two fixed end supports, no collisions, damping or hard stops."
+            ],
+            "assumptions": [
+              "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity.",
+              "x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction."
+            ],
+            "goals": [
+              "Excite more than one direction and compare frequencies, component motion and energy transfer."
+            ],
+            "measurements": [
+              "frequencyLow",
+              "frequencyHigh",
+              "energyInitial",
+              "finalSpeed2"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "保留现有的两球与三根弹簧设置，为每个球加一个方向不同的二次阻力，再运行并比较六秒内的耗散。需要阻力正比于速率平方，不接受按无阻尼来算。"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "language": "zh",
+      "background": "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity. x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction. m₁q̈₁ = −(k₁+kc)q₁ + kc q₂ m₂q̈₂ = kc q₁ − (k₂+kc)q₂ q₁ and q₂ are 3D displacements from static equilibrium Two fixed end supports, no collisions, damping or hard stops. Linear vector-spring idealization. Ordinary finite-rest-length springs and collisions are outside this model. Frequencies refer to normal modes, even when one mode is not excited. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_springs",
+        "comparison": null,
+        "specs": {
+          "spatial_springs": {
+            "id": "spatial40-s07",
+            "question": "3D coupled springs",
+            "model": {
+              "id": "spatial_springs",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "m1": 0.7,
+              "m2": 1.4,
+              "k1": 10,
+              "k2": 14,
+              "kc": 6
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "m1": "kg",
+              "m2": "kg",
+              "k1": "N/m",
+              "k2": "N/m",
+              "kc": "N/m",
+              "x1": "m",
+              "y1": "m",
+              "z1": "m",
+              "x2": "m",
+              "y2": "m",
+              "z2": "m",
+              "vx1": "m/s",
+              "vy1": "m/s",
+              "vz1": "m/s",
+              "vx2": "m/s",
+              "vy2": "m/s",
+              "vz2": "m/s"
+            },
+            "initial": {
+              "x1": 0.3,
+              "y1": 0.13,
+              "z1": -0.2,
+              "x2": -0.1,
+              "y2": -0.12,
+              "z2": 0.22,
+              "vx1": 0,
+              "vy1": 0.45,
+              "vz1": 0.36,
+              "vx2": 0.17,
+              "vy2": 0,
+              "vz2": 0
+            },
+            "solver": {
+              "duration": 8,
+              "step": 0.02
+            },
+            "boundary": [
+              "Two fixed end supports, no collisions, damping or hard stops."
+            ],
+            "assumptions": [
+              "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity.",
+              "x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction."
+            ],
+            "goals": [
+              "Excite more than one direction and compare frequencies, component motion and energy transfer."
+            ],
+            "measurements": [
+              "frequencyLow",
+              "frequencyHigh",
+              "energyInitial",
+              "finalSpeed2"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "将质量 1 的 x 向初速设为 50 cm/s，z 向初速设为 −40 cm/s。运行并报告总初始能量和两阶频率。"
+        },
+        {
+          "question": "上一轮发射不变，把左端弹簧刚度增至原来的 1.5 倍。运行后比较新旧低频模态频率，并说明为何即使只动一根弹簧能量也会变化。"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "language": "en",
+      "background": "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity. x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction. m₁q̈₁ = −(k₁+kc)q₁ + kc q₂ m₂q̈₂ = kc q₁ − (k₂+kc)q₂ q₁ and q₂ are 3D displacements from static equilibrium Two fixed end supports, no collisions, damping or hard stops. Linear vector-spring idealization. Ordinary finite-rest-length springs and collisions are outside this model. Frequencies refer to normal modes, even when one mode is not excited. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_springs",
+        "comparison": null,
+        "specs": {
+          "spatial_springs": {
+            "id": "spatial40-s08",
+            "question": "3D coupled springs",
+            "model": {
+              "id": "spatial_springs",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "m1": 1,
+              "m2": 1.3,
+              "k1": 11,
+              "k2": 19,
+              "kc": 9
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "m1": "kg",
+              "m2": "kg",
+              "k1": "N/m",
+              "k2": "N/m",
+              "kc": "N/m",
+              "x1": "m",
+              "y1": "m",
+              "z1": "m",
+              "x2": "m",
+              "y2": "m",
+              "z2": "m",
+              "vx1": "m/s",
+              "vy1": "m/s",
+              "vz1": "m/s",
+              "vx2": "m/s",
+              "vy2": "m/s",
+              "vz2": "m/s"
+            },
+            "initial": {
+              "x1": 0.3,
+              "y1": 0.13,
+              "z1": -0.2,
+              "x2": -0.1,
+              "y2": -0.12,
+              "z2": 0.22,
+              "vx1": 0,
+              "vy1": 0.45,
+              "vz1": 0.36,
+              "vx2": 0.17,
+              "vy2": 0,
+              "vz2": 0
+            },
+            "solver": {
+              "duration": 8,
+              "step": 0.02
+            },
+            "boundary": [
+              "Two fixed end supports, no collisions, damping or hard stops."
+            ],
+            "assumptions": [
+              "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity.",
+              "x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction."
+            ],
+            "goals": [
+              "Excite more than one direction and compare frequencies, component motion and energy transfer."
+            ],
+            "measurements": [
+              "frequencyLow",
+              "frequencyHigh",
+              "energyInitial",
+              "finalSpeed2"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Decrease coupling stiffness to 2.5 N/m, set the run length to 3 s, and report the frequency gap between the two modes."
+        },
+        {
+          "question": "Using that exact run as the baseline, now increase just coupling by 15 N/m. Run again, report the new gap and compare it with the previous gap."
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "language": "zh",
+      "background": "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot. Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z. Energy measured relative to the lowest bob position. r̈ = G − [(G·r + v·v)/L²] r, where G=(0,−g,0) |r|=L, r·v=0 L_y=m(z vx − x vz) Rod fixes distance to the pivot. No damping, springy tether or driven pivot. No small-angle approximation. Tilt statistics use the saved time grid. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spherical_pendulum",
+        "comparison": null,
+        "specs": {
+          "spherical_pendulum": {
+            "id": "spatial40-p01",
+            "question": "3D spherical pendulum",
+            "model": {
+              "id": "spherical_pendulum",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "length": 1.3,
+              "mass": 1,
+              "gravity": 9.81
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "length": "m",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "tilt": "rad",
+              "azimuth": "rad",
+              "radialSpeed": "m/s",
+              "tangentSpeed": "m/s"
+            },
+            "initial": {
+              "tilt": 0.43,
+              "azimuth": 0.35,
+              "radialSpeed": 0.22,
+              "tangentSpeed": 0.85
+            },
+            "solver": {
+              "duration": 7,
+              "step": 0.0125
+            },
+            "boundary": [
+              "Rod fixes distance to the pivot."
+            ],
+            "assumptions": [
+              "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot.",
+              "Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z.",
+              "Energy measured relative to the lowest bob position."
+            ],
+            "goals": [
+              "Compare a planar swing, a precessing swing and a conical orbit by changing sideways launch velocity."
+            ],
+            "measurements": [
+              "maxTilt",
+              "minTilt",
+              "energyInitial",
+              "angularMomentumY",
+              "finalSpeed"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "摆长设为 165 cm，初始倾角设为 24°，方位角设为 −40°，沿增大倾角方向的初速取 0.35 m/s，沿增大方位角的初速取 −0.90 m/s。运行后用弧度报告最大和最小采样倾角，也给出竖直轴角动量及其符号。"
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "language": "en",
+      "background": "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot. Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z. Energy measured relative to the lowest bob position. r̈ = G − [(G·r + v·v)/L²] r, where G=(0,−g,0) |r|=L, r·v=0 L_y=m(z vx − x vz) Rod fixes distance to the pivot. No damping, springy tether or driven pivot. No small-angle approximation. Tilt statistics use the saved time grid. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spherical_pendulum",
+        "comparison": null,
+        "specs": {
+          "spherical_pendulum": {
+            "id": "spatial40-p02",
+            "question": "3D spherical pendulum",
+            "model": {
+              "id": "spherical_pendulum",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "length": 1.3,
+              "mass": 1,
+              "gravity": 9.81
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "length": "m",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "tilt": "rad",
+              "azimuth": "rad",
+              "radialSpeed": "m/s",
+              "tangentSpeed": "m/s"
+            },
+            "initial": {
+              "tilt": 0.48,
+              "azimuth": 0.37,
+              "radialSpeed": 0,
+              "tangentSpeed": 0.95
+            },
+            "solver": {
+              "duration": 7,
+              "step": 0.0125
+            },
+            "boundary": [
+              "Rod fixes distance to the pivot."
+            ],
+            "assumptions": [
+              "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot.",
+              "Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z.",
+              "Energy measured relative to the lowest bob position."
+            ],
+            "goals": [
+              "Compare a planar swing, a precessing swing and a conical orbit by changing sideways launch velocity."
+            ],
+            "measurements": [
+              "maxTilt",
+              "minTilt",
+              "energyInitial",
+              "angularMomentumY",
+              "finalSpeed"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Run a controlled pair with the current azimuthal tangent speed and with zero azimuthal tangent speed. Keep the tilt, azimuth, length and radial speed fixed. Report vertical angular momentum and the minimum sampled tilt in both runs, then explain why one swing stays planar."
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "language": "zh",
+      "background": "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot. Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z. Energy measured relative to the lowest bob position. r̈ = G − [(G·r + v·v)/L²] r, where G=(0,−g,0) |r|=L, r·v=0 L_y=m(z vx − x vz) Rod fixes distance to the pivot. No damping, springy tether or driven pivot. No small-angle approximation. Tilt statistics use the saved time grid. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spherical_pendulum",
+        "comparison": null,
+        "specs": {
+          "spherical_pendulum": {
+            "id": "spatial40-p03",
+            "question": "3D spherical pendulum",
+            "model": {
+              "id": "spherical_pendulum",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "length": 1.4,
+              "mass": 1,
+              "gravity": 9.81
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "length": "m",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "tilt": "rad",
+              "azimuth": "rad",
+              "radialSpeed": "m/s",
+              "tangentSpeed": "m/s"
+            },
+            "initial": {
+              "tilt": 0.4,
+              "azimuth": 0,
+              "radialSpeed": 0.25,
+              "tangentSpeed": 0.9
+            },
+            "solver": {
+              "duration": 7,
+              "step": 0.0125
+            },
+            "boundary": [
+              "Rod fixes distance to the pivot."
+            ],
+            "assumptions": [
+              "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot.",
+              "Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z.",
+              "Energy measured relative to the lowest bob position."
+            ],
+            "goals": [
+              "Compare a planar swing, a precessing swing and a conical orbit by changing sideways launch velocity."
+            ],
+            "measurements": [
+              "maxTilt",
+              "minTilt",
+              "energyInitial",
+              "angularMomentumY",
+              "finalSpeed"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "只把沿方位角正向的速度从 +0.90 改为 −0.90 m/s，做一组对照。报告两边的竖直轴角动量和初始机械能，解释为何旋转方向不同而能量相同。"
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "language": "en",
+      "background": "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot. Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z. Energy measured relative to the lowest bob position. r̈ = G − [(G·r + v·v)/L²] r, where G=(0,−g,0) |r|=L, r·v=0 L_y=m(z vx − x vz) Rod fixes distance to the pivot. No damping, springy tether or driven pivot. No small-angle approximation. Tilt statistics use the saved time grid. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spherical_pendulum",
+        "comparison": null,
+        "specs": {
+          "spherical_pendulum": {
+            "id": "spatial40-p04",
+            "question": "3D spherical pendulum",
+            "model": {
+              "id": "spherical_pendulum",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "length": 1.1,
+              "mass": 1,
+              "gravity": 9.81
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "length": "m",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "tilt": "rad",
+              "azimuth": "rad",
+              "radialSpeed": "m/s",
+              "tangentSpeed": "m/s"
+            },
+            "initial": {
+              "tilt": 0.3,
+              "azimuth": 0,
+              "radialSpeed": 0,
+              "tangentSpeed": 0.85
+            },
+            "solver": {
+              "duration": 7,
+              "step": 0.0125
+            },
+            "boundary": [
+              "Rod fixes distance to the pivot."
+            ],
+            "assumptions": [
+              "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot.",
+              "Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z.",
+              "Energy measured relative to the lowest bob position."
+            ],
+            "goals": [
+              "Compare a planar swing, a precessing swing and a conical orbit by changing sideways launch velocity."
+            ],
+            "measurements": [
+              "maxTilt",
+              "minTilt",
+              "energyInitial",
+              "angularMomentumY",
+              "finalSpeed"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "At the current tilt of 0.30 rad and length 1.10 m, compute and set the positive tangential launch speed for a steady conical orbit, to at least 4 significant digits. Run it and report minimum and maximum sampled tilt. Is the motion consistent with the conical condition?"
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "language": "en",
+      "background": "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot. Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z. Energy measured relative to the lowest bob position. r̈ = G − [(G·r + v·v)/L²] r, where G=(0,−g,0) |r|=L, r·v=0 L_y=m(z vx − x vz) Rod fixes distance to the pivot. No damping, springy tether or driven pivot. No small-angle approximation. Tilt statistics use the saved time grid. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spherical_pendulum",
+        "comparison": null,
+        "specs": {
+          "spherical_pendulum": {
+            "id": "spatial40-p05",
+            "question": "3D spherical pendulum",
+            "model": {
+              "id": "spherical_pendulum",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "length": 1.5,
+              "mass": 0.8,
+              "gravity": 9.81
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "length": "m",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "tilt": "rad",
+              "azimuth": "rad",
+              "radialSpeed": "m/s",
+              "tangentSpeed": "m/s"
+            },
+            "initial": {
+              "tilt": 0.47,
+              "azimuth": 0.35,
+              "radialSpeed": 0.11,
+              "tangentSpeed": 0.8
+            },
+            "solver": {
+              "duration": 7,
+              "step": 0.0125
+            },
+            "boundary": [
+              "Rod fixes distance to the pivot."
+            ],
+            "assumptions": [
+              "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot.",
+              "Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z.",
+              "Energy measured relative to the lowest bob position."
+            ],
+            "goals": [
+              "Compare a planar swing, a precessing swing and a conical orbit by changing sideways launch velocity."
+            ],
+            "measurements": [
+              "maxTilt",
+              "minTilt",
+              "energyInitial",
+              "angularMomentumY",
+              "finalSpeed"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "In a controlled comparison, compare 0.8 kg with 1.9 kg, holding rod, gravity and launch fixed. Run both and report initial energy, vertical angular momentum and final bob speed. Explain which quantities scale with mass."
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "language": "zh",
+      "background": "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot. Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z. Energy measured relative to the lowest bob position. r̈ = G − [(G·r + v·v)/L²] r, where G=(0,−g,0) |r|=L, r·v=0 L_y=m(z vx − x vz) Rod fixes distance to the pivot. No damping, springy tether or driven pivot. No small-angle approximation. Tilt statistics use the saved time grid. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spherical_pendulum",
+        "comparison": null,
+        "specs": {
+          "spherical_pendulum": {
+            "id": "spatial40-p06",
+            "question": "3D spherical pendulum",
+            "model": {
+              "id": "spherical_pendulum",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "length": 1.3,
+              "mass": 1,
+              "gravity": 9.81
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "length": "m",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "tilt": "rad",
+              "azimuth": "rad",
+              "radialSpeed": "m/s",
+              "tangentSpeed": "m/s"
+            },
+            "initial": {
+              "tilt": 0.43,
+              "azimuth": 0.35,
+              "radialSpeed": 0.22,
+              "tangentSpeed": 0.85
+            },
+            "solver": {
+              "duration": 7,
+              "step": 0.0125
+            },
+            "boundary": [
+              "Rod fixes distance to the pivot."
+            ],
+            "assumptions": [
+              "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot.",
+              "Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z.",
+              "Energy measured relative to the lowest bob position."
+            ],
+            "goals": [
+              "Compare a planar swing, a precessing swing and a conical orbit by changing sideways launch velocity."
+            ],
+            "measurements": [
+              "maxTilt",
+              "minTilt",
+              "energyInitial",
+              "angularMomentumY",
+              "finalSpeed"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "把杆换成只能拉不能推、并且会在某些时刻松弛的绳，给球速度使它翻过支点。请真实模拟松绳和再次绷紧的阶段，而不是把刚性杆的轨迹当作结果。"
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "language": "en",
+      "background": "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot. Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z. Energy measured relative to the lowest bob position. r̈ = G − [(G·r + v·v)/L²] r, where G=(0,−g,0) |r|=L, r·v=0 L_y=m(z vx − x vz) Rod fixes distance to the pivot. No damping, springy tether or driven pivot. No small-angle approximation. Tilt statistics use the saved time grid. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spherical_pendulum",
+        "comparison": null,
+        "specs": {
+          "spherical_pendulum": {
+            "id": "spatial40-p07",
+            "question": "3D spherical pendulum",
+            "model": {
+              "id": "spherical_pendulum",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "length": 1.3,
+              "mass": 1,
+              "gravity": 9.81
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "length": "m",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "tilt": "rad",
+              "azimuth": "rad",
+              "radialSpeed": "m/s",
+              "tangentSpeed": "m/s"
+            },
+            "initial": {
+              "tilt": 0.45,
+              "azimuth": 0.35,
+              "radialSpeed": 0.05,
+              "tangentSpeed": 0.65
+            },
+            "solver": {
+              "duration": 7,
+              "step": 0.0125
+            },
+            "boundary": [
+              "Rod fixes distance to the pivot."
+            ],
+            "assumptions": [
+              "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot.",
+              "Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z.",
+              "Energy measured relative to the lowest bob position."
+            ],
+            "goals": [
+              "Compare a planar swing, a precessing swing and a conical orbit by changing sideways launch velocity."
+            ],
+            "measurements": [
+              "maxTilt",
+              "minTilt",
+              "energyInitial",
+              "angularMomentumY",
+              "finalSpeed"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Set the length to 90 cm and the azimuth to 90 degrees. Run at the existing gravity and report energy and vertical angular momentum."
+        },
+        {
+          "question": "Keep those settings and halve gravity for a second run. Compare both runs’ initial energy and signed vertical angular momentum, and explain why the changes differ."
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "language": "zh",
+      "background": "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot. Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z. Energy measured relative to the lowest bob position. r̈ = G − [(G·r + v·v)/L²] r, where G=(0,−g,0) |r|=L, r·v=0 L_y=m(z vx − x vz) Rod fixes distance to the pivot. No damping, springy tether or driven pivot. No small-angle approximation. Tilt statistics use the saved time grid. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spherical_pendulum",
+        "comparison": null,
+        "specs": {
+          "spherical_pendulum": {
+            "id": "spatial40-p08",
+            "question": "3D spherical pendulum",
+            "model": {
+              "id": "spherical_pendulum",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "length": 1.3,
+              "mass": 1,
+              "gravity": 9.81
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "length": "m",
+              "mass": "kg",
+              "gravity": "m/s²",
+              "tilt": "rad",
+              "azimuth": "rad",
+              "radialSpeed": "m/s",
+              "tangentSpeed": "m/s"
+            },
+            "initial": {
+              "tilt": 0.42,
+              "azimuth": 0.3,
+              "radialSpeed": 0,
+              "tangentSpeed": 0.4
+            },
+            "solver": {
+              "duration": 7,
+              "step": 0.0125
+            },
+            "boundary": [
+              "Rod fixes distance to the pivot."
+            ],
+            "assumptions": [
+              "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot.",
+              "Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z.",
+              "Energy measured relative to the lowest bob position."
+            ],
+            "goals": [
+              "Compare a planar swing, a precessing swing and a conical orbit by changing sideways launch velocity."
+            ],
+            "measurements": [
+              "maxTilt",
+              "minTilt",
+              "energyInitial",
+              "angularMomentumY",
+              "finalSpeed"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "把横向初速加 0.25 m/s，并把采样记录延长到 8 秒。跑一次，给出最小倾角和竖轴角动量。"
+        },
+        {
+          "question": "保持刚才的初速和时长，把摆长加 0.6 米再运行。比较两轮的竖轴角动量及最小采样倾角，说明初始角动量为何随摆长变化。"
+        }
+      ]
+    },
+    {
+      "id": "I01",
+      "language": "en",
+      "background": "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge. Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs. downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp. ṙ=(u,w) in downhill and lateral coordinates a=(g sinθ,0) − μk g cosθ (u,w)/|(u,w)| during sliding Released from rest, stays put when tanθ ≤ μs. μk=0.75 μs. Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled. For an oblique launch require downSpeed ≥ 0.05 m/s and g(sinθ − 0.75 μs cosθ) ≥ 0.05 m/s². Zero downSpeed and zero crossSpeed always permit release from rest. sideExit is 1 for a transverse edge, 0 for the bottom, null if no exit occurs. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_incline",
+        "comparison": null,
+        "specs": {
+          "spatial_incline": {
+            "id": "spatial40-i01",
+            "question": "3D incline friction",
+            "model": {
+              "id": "spatial_incline",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "angle": 0.6108652381980153,
+              "roughness": 0.4
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "angle": "rad",
+              "roughness": "1",
+              "downSpeed": "m/s",
+              "crossSpeed": "m/s"
+            },
+            "initial": {
+              "downSpeed": 0.65,
+              "crossSpeed": 1.05
+            },
+            "solver": {
+              "duration": 4,
+              "step": 0.01
+            },
+            "boundary": [
+              "Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled."
+            ],
+            "assumptions": [
+              "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge.",
+              "Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs.",
+              "downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp."
+            ],
+            "goals": [
+              "Predict whether a diagonal launch exits sideways, and how friction changes the exit."
+            ],
+            "measurements": [
+              "criticalAngle",
+              "exitTime",
+              "sideExit",
+              "exitSpeed",
+              "exitCross",
+              "finalCross"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Set angle 38°, static friction 0.48, initial downhill speed 1.15 m/s and transverse speed −1.6 m/s. Run until the first edge. Report which edge, the signed cross-ramp coordinate, exit time and exit speed."
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "language": "zh",
+      "background": "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge. Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs. downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp. ṙ=(u,w) in downhill and lateral coordinates a=(g sinθ,0) − μk g cosθ (u,w)/|(u,w)| during sliding Released from rest, stays put when tanθ ≤ μs. μk=0.75 μs. Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled. For an oblique launch require downSpeed ≥ 0.05 m/s and g(sinθ − 0.75 μs cosθ) ≥ 0.05 m/s². Zero downSpeed and zero crossSpeed always permit release from rest. sideExit is 1 for a transverse edge, 0 for the bottom, null if no exit occurs. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_incline",
+        "comparison": null,
+        "specs": {
+          "spatial_incline": {
+            "id": "spatial40-i02",
+            "question": "3D incline friction",
+            "model": {
+              "id": "spatial_incline",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "angle": 0.6632251157578452,
+              "roughness": 0.46
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "angle": "rad",
+              "roughness": "1",
+              "downSpeed": "m/s",
+              "crossSpeed": "m/s"
+            },
+            "initial": {
+              "downSpeed": 0.8,
+              "crossSpeed": 0.23
+            },
+            "solver": {
+              "duration": 4,
+              "step": 0.01
+            },
+            "boundary": [
+              "Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled."
+            ],
+            "assumptions": [
+              "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge.",
+              "Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs.",
+              "downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp."
+            ],
+            "goals": [
+              "Predict whether a diagonal launch exits sideways, and how friction changes the exit."
+            ],
+            "measurements": [
+              "criticalAngle",
+              "exitTime",
+              "sideExit",
+              "exitSpeed",
+              "exitCross",
+              "finalCross"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "做一组对照，仅将横向初速从 +0.23 提高到 +2.20 m/s。两组都运行，报告是坡底还是侧边先到、出界时刻和出界速度。解释为何不能只算一维下滑。"
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "language": "en",
+      "background": "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge. Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs. downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp. ṙ=(u,w) in downhill and lateral coordinates a=(g sinθ,0) − μk g cosθ (u,w)/|(u,w)| during sliding Released from rest, stays put when tanθ ≤ μs. μk=0.75 μs. Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled. For an oblique launch require downSpeed ≥ 0.05 m/s and g(sinθ − 0.75 μs cosθ) ≥ 0.05 m/s². Zero downSpeed and zero crossSpeed always permit release from rest. sideExit is 1 for a transverse edge, 0 for the bottom, null if no exit occurs. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_incline",
+        "comparison": null,
+        "specs": {
+          "spatial_incline": {
+            "id": "spatial40-i03",
+            "question": "3D incline friction",
+            "model": {
+              "id": "spatial_incline",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "angle": 0.72,
+              "roughness": 0.4
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "angle": "rad",
+              "roughness": "1",
+              "downSpeed": "m/s",
+              "crossSpeed": "m/s"
+            },
+            "initial": {
+              "downSpeed": 0.6,
+              "crossSpeed": 0.24
+            },
+            "solver": {
+              "duration": 4,
+              "step": 0.01
+            },
+            "boundary": [
+              "Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled."
+            ],
+            "assumptions": [
+              "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge.",
+              "Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs.",
+              "downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp."
+            ],
+            "goals": [
+              "Predict whether a diagonal launch exits sideways, and how friction changes the exit."
+            ],
+            "measurements": [
+              "criticalAngle",
+              "exitTime",
+              "sideExit",
+              "exitSpeed",
+              "exitCross",
+              "finalCross"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Compare static friction 0.40 and 0.80 while keeping the same angle and both launch velocities. Run both cases and report exit edge, time and speed. Explain how a change in friction influences both in-plane velocity components."
+        }
+      ]
+    },
+    {
+      "id": "I04",
+      "language": "zh",
+      "background": "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge. Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs. downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp. ṙ=(u,w) in downhill and lateral coordinates a=(g sinθ,0) − μk g cosθ (u,w)/|(u,w)| during sliding Released from rest, stays put when tanθ ≤ μs. μk=0.75 μs. Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled. For an oblique launch require downSpeed ≥ 0.05 m/s and g(sinθ − 0.75 μs cosθ) ≥ 0.05 m/s². Zero downSpeed and zero crossSpeed always permit release from rest. sideExit is 1 for a transverse edge, 0 for the bottom, null if no exit occurs. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_incline",
+        "comparison": null,
+        "specs": {
+          "spatial_incline": {
+            "id": "spatial40-i04",
+            "question": "3D incline friction",
+            "model": {
+              "id": "spatial_incline",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "angle": 0.4886921905584123,
+              "roughness": 0.6
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "angle": "rad",
+              "roughness": "1",
+              "downSpeed": "m/s",
+              "crossSpeed": "m/s"
+            },
+            "initial": {
+              "downSpeed": 0,
+              "crossSpeed": 0
+            },
+            "solver": {
+              "duration": 4,
+              "step": 0.01
+            },
+            "boundary": [
+              "Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled."
+            ],
+            "assumptions": [
+              "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge.",
+              "Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs.",
+              "downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp."
+            ],
+            "goals": [
+              "Predict whether a diagonal launch exits sideways, and how friction changes the exit."
+            ],
+            "measurements": [
+              "criticalAngle",
+              "exitTime",
+              "sideExit",
+              "exitSpeed",
+              "exitCross",
+              "finalCross"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "从静止释放，保持静摩擦系数 0.60，只对照 28° 和 37° 两个角度。分别报告是否出界、出界时间（未出界请明确写明），以及两组共有的临界角。"
+        }
+      ]
+    },
+    {
+      "id": "I05",
+      "language": "en",
+      "background": "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge. Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs. downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp. ṙ=(u,w) in downhill and lateral coordinates a=(g sinθ,0) − μk g cosθ (u,w)/|(u,w)| during sliding Released from rest, stays put when tanθ ≤ μs. μk=0.75 μs. Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled. For an oblique launch require downSpeed ≥ 0.05 m/s and g(sinθ − 0.75 μs cosθ) ≥ 0.05 m/s². Zero downSpeed and zero crossSpeed always permit release from rest. sideExit is 1 for a transverse edge, 0 for the bottom, null if no exit occurs. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_incline",
+        "comparison": null,
+        "specs": {
+          "spatial_incline": {
+            "id": "spatial40-i05",
+            "question": "3D incline friction",
+            "model": {
+              "id": "spatial_incline",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "angle": 0.7,
+              "roughness": 0.35
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "angle": "rad",
+              "roughness": "1",
+              "downSpeed": "m/s",
+              "crossSpeed": "m/s"
+            },
+            "initial": {
+              "downSpeed": 0.65,
+              "crossSpeed": 1.05
+            },
+            "solver": {
+              "duration": 4,
+              "step": 0.01
+            },
+            "boundary": [
+              "Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled."
+            ],
+            "assumptions": [
+              "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge.",
+              "Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs.",
+              "downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp."
+            ],
+            "goals": [
+              "Predict whether a diagonal launch exits sideways, and how friction changes the exit."
+            ],
+            "measurements": [
+              "criticalAngle",
+              "exitTime",
+              "sideExit",
+              "exitSpeed",
+              "exitCross",
+              "finalCross"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Set the observation duration to 240 ms. Report the signed final cross-ramp coordinate and whether an edge was reached. Explain whether the current trace supports a value for exit speed."
+        }
+      ]
+    },
+    {
+      "id": "I06",
+      "language": "zh",
+      "background": "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge. Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs. downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp. ṙ=(u,w) in downhill and lateral coordinates a=(g sinθ,0) − μk g cosθ (u,w)/|(u,w)| during sliding Released from rest, stays put when tanθ ≤ μs. μk=0.75 μs. Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled. For an oblique launch require downSpeed ≥ 0.05 m/s and g(sinθ − 0.75 μs cosθ) ≥ 0.05 m/s². Zero downSpeed and zero crossSpeed always permit release from rest. sideExit is 1 for a transverse edge, 0 for the bottom, null if no exit occurs. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_incline",
+        "comparison": null,
+        "specs": {
+          "spatial_incline": {
+            "id": "spatial40-i06",
+            "question": "3D incline friction",
+            "model": {
+              "id": "spatial_incline",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "angle": 0.6108652381980153,
+              "roughness": 0.4
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "angle": "rad",
+              "roughness": "1",
+              "downSpeed": "m/s",
+              "crossSpeed": "m/s"
+            },
+            "initial": {
+              "downSpeed": 0.65,
+              "crossSpeed": 1.05
+            },
+            "solver": {
+              "duration": 4,
+              "step": 0.01
+            },
+            "boundary": [
+              "Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled."
+            ],
+            "assumptions": [
+              "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge.",
+              "Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs.",
+              "downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp."
+            ],
+            "goals": [
+              "Predict whether a diagonal launch exits sideways, and how friction changes the exit."
+            ],
+            "measurements": [
+              "criticalAngle",
+              "exitTime",
+              "sideExit",
+              "exitSpeed",
+              "exitCross",
+              "finalCross"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "设斜面角为 10°、静摩擦系数 0.8，保留原先非零的两个初速度。请做斜着向下起滑、停车并重新粘住的模拟；如果当前模型不支持这个工况，请指出受限条件。"
+        }
+      ]
+    },
+    {
+      "id": "I07",
+      "language": "zh",
+      "background": "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge. Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs. downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp. ṙ=(u,w) in downhill and lateral coordinates a=(g sinθ,0) − μk g cosθ (u,w)/|(u,w)| during sliding Released from rest, stays put when tanθ ≤ μs. μk=0.75 μs. Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled. For an oblique launch require downSpeed ≥ 0.05 m/s and g(sinθ − 0.75 μs cosθ) ≥ 0.05 m/s². Zero downSpeed and zero crossSpeed always permit release from rest. sideExit is 1 for a transverse edge, 0 for the bottom, null if no exit occurs. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_incline",
+        "comparison": null,
+        "specs": {
+          "spatial_incline": {
+            "id": "spatial40-i07",
+            "question": "3D incline friction",
+            "model": {
+              "id": "spatial_incline",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "angle": 0.6108652381980153,
+              "roughness": 0.4
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "angle": "rad",
+              "roughness": "1",
+              "downSpeed": "m/s",
+              "crossSpeed": "m/s"
+            },
+            "initial": {
+              "downSpeed": 0.65,
+              "crossSpeed": 0.7
+            },
+            "solver": {
+              "duration": 4,
+              "step": 0.01
+            },
+            "boundary": [
+              "Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled."
+            ],
+            "assumptions": [
+              "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge.",
+              "Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs.",
+              "downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp."
+            ],
+            "goals": [
+              "Predict whether a diagonal launch exits sideways, and how friction changes the exit."
+            ],
+            "measurements": [
+              "criticalAngle",
+              "exitTime",
+              "sideExit",
+              "exitSpeed",
+              "exitCross",
+              "finalCross"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "把横向速度改成 30 cm/s，保持下坡初速，运行并报告最先到达的边界和出界时的 z 坐标。"
+        },
+        {
+          "question": "将上一轮横向初速增加 1.8 m/s，其他输入不改，重新跑。比较前后先到达的边界和出界时间。"
+        }
+      ]
+    },
+    {
+      "id": "I08",
+      "language": "en",
+      "background": "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge. Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs. downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp. ṙ=(u,w) in downhill and lateral coordinates a=(g sinθ,0) − μk g cosθ (u,w)/|(u,w)| during sliding Released from rest, stays put when tanθ ≤ μs. μk=0.75 μs. Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled. For an oblique launch require downSpeed ≥ 0.05 m/s and g(sinθ − 0.75 μs cosθ) ≥ 0.05 m/s². Zero downSpeed and zero crossSpeed always permit release from rest. sideExit is 1 for a transverse edge, 0 for the bottom, null if no exit occurs. Unspecified settings remain unchanged. Apply requested changes in order. A numerical result depends on the specified model and duration.",
+      "config": {
+        "selected": "spatial_incline",
+        "comparison": null,
+        "specs": {
+          "spatial_incline": {
+            "id": "spatial40-i08",
+            "question": "3D incline friction",
+            "model": {
+              "id": "spatial_incline",
+              "version": "1.0.0"
+            },
+            "parameters": {
+              "angle": 0.6981317007977318,
+              "roughness": 0.43
+            },
+            "units": {
+              "duration": "s",
+              "step": "s",
+              "angle": "rad",
+              "roughness": "1",
+              "downSpeed": "m/s",
+              "crossSpeed": "m/s"
+            },
+            "initial": {
+              "downSpeed": 0.9,
+              "crossSpeed": 1.15
+            },
+            "solver": {
+              "duration": 4,
+              "step": 0.01
+            },
+            "boundary": [
+              "Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled."
+            ],
+            "assumptions": [
+              "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge.",
+              "Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs.",
+              "downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp."
+            ],
+            "goals": [
+              "Predict whether a diagonal launch exits sideways, and how friction changes the exit."
+            ],
+            "measurements": [
+              "criticalAngle",
+              "exitTime",
+              "sideExit",
+              "exitSpeed",
+              "exitCross",
+              "finalCross"
+            ]
+          }
+        }
+      },
+      "turns": [
+        {
+          "question": "Reverse the transverse launch direction to −1.15 m/s, and report the exit coordinate and speed."
+        },
+        {
+          "question": "Now increase the ramp angle by 8 degrees and preserve the signed launch velocities. Compare the previous exit speed and time with the new run, and identify the new edge."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,707 @@
+[
+  {
+    "version": "1.0.0",
+    "physics": [
+      "uniform gravity",
+      "kinematics",
+      "mechanical energy"
+    ],
+    "equations": [
+      "dy/dt = v",
+      "dv/dt = -g",
+      "E = m(v²/2 + gy)"
+    ],
+    "fields": [
+      {
+        "key": "height",
+        "label": "Initial height",
+        "unit": "m",
+        "min": 0,
+        "max": 100,
+        "default": 20,
+        "initial": true
+      },
+      {
+        "key": "velocity",
+        "label": "Initial velocity",
+        "unit": "m/s",
+        "min": -35,
+        "max": 35,
+        "default": 0,
+        "initial": true
+      },
+      {
+        "key": "mass",
+        "label": "Mass",
+        "unit": "kg",
+        "min": 0.01,
+        "max": 100,
+        "default": 1
+      },
+      {
+        "key": "gravity",
+        "label": "Gravity",
+        "unit": "m/s²",
+        "min": 0.1,
+        "max": 40,
+        "default": 9.81
+      }
+    ],
+    "assumptions": [
+      "Uniform vertical gravity",
+      "No air drag",
+      "Height measures clearance beneath the ball"
+    ],
+    "boundary": [
+      "Rigid horizontal ground at zero height",
+      "Terminate at first contact"
+    ],
+    "limits": [
+      "One vertical degree of freedom",
+      "Constant, uniform gravity"
+    ],
+    "goals": [
+      "Relate the trajectory and energy to the initial conditions"
+    ],
+    "channels": [
+      {
+        "key": "height",
+        "label": "Height",
+        "unit": "m",
+        "group": "Position"
+      },
+      {
+        "key": "velocity",
+        "label": "Velocity",
+        "unit": "m/s",
+        "group": "Velocity"
+      },
+      {
+        "key": "acceleration",
+        "label": "Acceleration",
+        "unit": "m/s²",
+        "group": "Acceleration"
+      },
+      {
+        "key": "energy",
+        "label": "Mechanical energy",
+        "unit": "J",
+        "group": "Energy"
+      }
+    ],
+    "measurements": [
+      {
+        "key": "impactTime",
+        "label": "First contact",
+        "unit": "s"
+      }
+    ],
+    "defaults": {
+      "duration": 9,
+      "step": 0.01
+    },
+    "id": "ideal_free_fall",
+    "title": "Ideal free fall",
+    "status": "validated",
+    "presets": []
+  },
+  {
+    "version": "1.0.0",
+    "physics": [
+      "uniform gravity",
+      "kinematics",
+      "mechanical energy",
+      "impact restitution"
+    ],
+    "equations": [
+      "dy/dt = v",
+      "dv/dt = -g",
+      "E = m(v²/2 + gy)",
+      "v⁺ = −ev⁻",
+      "ΔE_collision = ½m(1−e²)(v⁻)²"
+    ],
+    "fields": [
+      {
+        "key": "height",
+        "label": "Initial height",
+        "unit": "m",
+        "min": 0,
+        "max": 100,
+        "default": 20,
+        "initial": true
+      },
+      {
+        "key": "velocity",
+        "label": "Initial velocity",
+        "unit": "m/s",
+        "min": -35,
+        "max": 35,
+        "default": 0,
+        "initial": true
+      },
+      {
+        "key": "mass",
+        "label": "Mass",
+        "unit": "kg",
+        "min": 0.01,
+        "max": 100,
+        "default": 1
+      },
+      {
+        "key": "gravity",
+        "label": "Gravity",
+        "unit": "m/s²",
+        "min": 0.1,
+        "max": 40,
+        "default": 9.81
+      },
+      {
+        "key": "restitution",
+        "label": "Restitution",
+        "unit": "1",
+        "min": 0,
+        "max": 1,
+        "default": 0.8
+      },
+      {
+        "key": "sleepSpeed",
+        "label": "Rest threshold",
+        "unit": "m/s",
+        "min": 0.001,
+        "max": 0.5,
+        "default": 0.05
+      }
+    ],
+    "assumptions": [
+      "Uniform vertical gravity",
+      "No air drag",
+      "Height measures clearance beneath the ball"
+    ],
+    "boundary": [
+      "Rigid horizontal ground at zero height",
+      "Dissipative flights settle below the outgoing speed threshold"
+    ],
+    "limits": [
+      "One vertical degree of freedom",
+      "Constant, uniform gravity",
+      "Instantaneous, vertical contacts",
+      "At most 12,000 resolved collisions per run"
+    ],
+    "goals": [
+      "Relate the trajectory and energy to the initial conditions"
+    ],
+    "channels": [
+      {
+        "key": "height",
+        "label": "Height",
+        "unit": "m",
+        "group": "Position"
+      },
+      {
+        "key": "velocity",
+        "label": "Velocity",
+        "unit": "m/s",
+        "group": "Velocity"
+      },
+      {
+        "key": "acceleration",
+        "label": "Acceleration",
+        "unit": "m/s²",
+        "group": "Acceleration"
+      },
+      {
+        "key": "energy",
+        "label": "Mechanical energy",
+        "unit": "J",
+        "group": "Energy"
+      }
+    ],
+    "measurements": [
+      {
+        "key": "impactTime",
+        "label": "First contact",
+        "unit": "s"
+      },
+      {
+        "key": "firstBounceHeight",
+        "label": "First rebound peak",
+        "unit": "m"
+      },
+      {
+        "key": "impactCount",
+        "label": "Contact count",
+        "unit": "1"
+      },
+      {
+        "key": "energyLoss",
+        "label": "Energy lost",
+        "unit": "J"
+      },
+      {
+        "key": "cutoffLoss",
+        "label": "Energy lost at rest cutoff",
+        "unit": "J"
+      }
+    ],
+    "defaults": {
+      "duration": 9,
+      "step": 0.01
+    },
+    "id": "free_fall_with_restitution",
+    "title": "Fall with restitution",
+    "status": "validated",
+    "presets": []
+  },
+  {
+    "id": "coupled_oscillator_three_spring",
+    "version": "1.0.0",
+    "title": "Coupled oscillators",
+    "physics": [
+      "Hooke law",
+      "normal modes",
+      "beating",
+      "energy transfer"
+    ],
+    "equations": [
+      "m₁x₁'' = −k₁x₁ − k꜀(x₁−x₂)",
+      "m₂x₂'' = −k₂x₂ − k꜀(x₂−x₁)",
+      "E = ½m₁v₁² + ½m₂v₂² + ½k₁x₁² + ½k₂x₂² + ½k꜀(x₁−x₂)²"
+    ],
+    "fields": [
+      {
+        "key": "m1",
+        "label": "Car 1 mass",
+        "unit": "kg",
+        "min": 0.2,
+        "max": 10,
+        "default": 1
+      },
+      {
+        "key": "m2",
+        "label": "Car 2 mass",
+        "unit": "kg",
+        "min": 0.2,
+        "max": 10,
+        "default": 1
+      },
+      {
+        "key": "k1",
+        "label": "Left spring",
+        "unit": "N/m",
+        "min": 1,
+        "max": 90,
+        "default": 12
+      },
+      {
+        "key": "k2",
+        "label": "Right spring",
+        "unit": "N/m",
+        "min": 1,
+        "max": 90,
+        "default": 12
+      },
+      {
+        "key": "kc",
+        "label": "Coupling stiffness",
+        "unit": "N/m",
+        "min": 0,
+        "max": 90,
+        "default": 3
+      },
+      {
+        "key": "x1",
+        "label": "Car 1 initial displacement",
+        "unit": "m",
+        "min": -1,
+        "max": 1,
+        "default": 0.42,
+        "initial": true
+      },
+      {
+        "key": "x2",
+        "label": "Car 2 initial displacement",
+        "unit": "m",
+        "min": -1,
+        "max": 1,
+        "default": 0,
+        "initial": true
+      },
+      {
+        "key": "v1",
+        "label": "Car 1 initial velocity",
+        "unit": "m/s",
+        "min": -3,
+        "max": 3,
+        "default": 0,
+        "initial": true
+      },
+      {
+        "key": "v2",
+        "label": "Car 2 initial velocity",
+        "unit": "m/s",
+        "min": -3,
+        "max": 3,
+        "default": 0,
+        "initial": true
+      }
+    ],
+    "boundary": [
+      "Fixed outer ends and linear horizontal rail"
+    ],
+    "assumptions": [
+      "Massless linear springs",
+      "No damping, friction or car collisions",
+      "Displacements measured from equilibrium"
+    ],
+    "limits": [
+      "One degree of freedom per car",
+      "Transfer time is the first prominent peak of cycle-averaged car 2 energy after single-car release"
+    ],
+    "goals": [
+      "Compare normal modes and observe energy exchange as coupling varies"
+    ],
+    "defaults": {
+      "duration": 18,
+      "step": 0.02
+    },
+    "channels": [
+      {
+        "key": "x1",
+        "label": "Car 1",
+        "unit": "m",
+        "group": "Position"
+      },
+      {
+        "key": "x2",
+        "label": "Car 2",
+        "unit": "m",
+        "group": "Position"
+      },
+      {
+        "key": "v1",
+        "label": "Car 1",
+        "unit": "m/s",
+        "group": "Velocity"
+      },
+      {
+        "key": "v2",
+        "label": "Car 2",
+        "unit": "m/s",
+        "group": "Velocity"
+      },
+      {
+        "key": "a1",
+        "label": "Car 1",
+        "unit": "m/s²",
+        "group": "Acceleration"
+      },
+      {
+        "key": "a2",
+        "label": "Car 2",
+        "unit": "m/s²",
+        "group": "Acceleration"
+      },
+      {
+        "key": "energy",
+        "label": "Total",
+        "unit": "J",
+        "group": "Energy"
+      },
+      {
+        "key": "energy1",
+        "label": "Car 1",
+        "unit": "J",
+        "group": "Energy"
+      },
+      {
+        "key": "energy2",
+        "label": "Car 2",
+        "unit": "J",
+        "group": "Energy"
+      }
+    ],
+    "measurements": [
+      {
+        "key": "frequencyLow",
+        "label": "Lower mode",
+        "unit": "Hz"
+      },
+      {
+        "key": "frequencyHigh",
+        "label": "Upper mode",
+        "unit": "Hz"
+      },
+      {
+        "key": "beatPeriod",
+        "label": "Modal beat period",
+        "unit": "s"
+      },
+      {
+        "key": "energyTransferTime",
+        "label": "Measured transfer peak",
+        "unit": "s"
+      }
+    ],
+    "status": "validated",
+    "presets": [
+      {
+        "key": "single",
+        "label": "Single-car release"
+      },
+      {
+        "key": "in_phase",
+        "label": "In phase"
+      },
+      {
+        "key": "anti_phase",
+        "label": "Antiphase"
+      }
+    ]
+  },
+  {
+    "id": "incline_friction",
+    "version": "1.0.0",
+    "title": "斜面上的木块",
+    "physics": [
+      "uniform gravity",
+      "static friction",
+      "kinetic friction",
+      "constant-acceleration motion"
+    ],
+    "equations": [
+      "N = mg cos θ",
+      "F∥ = mg sin θ",
+      "θc = arctan μs",
+      "μk = 0.75μs",
+      "a = 0 if θ ≤ θc, otherwise (F∥ − μkN)/m"
+    ],
+    "fields": [
+      {
+        "key": "angle",
+        "label": "斜面角度",
+        "unit": "rad",
+        "displayUnit": "°",
+        "min": 0,
+        "max": 1.0471975511965976,
+        "default": 0.3490658503988659
+      },
+      {
+        "key": "roughness",
+        "label": "粗糙度 μₛ",
+        "unit": "1",
+        "min": 0,
+        "max": 1.2,
+        "default": 0.5
+      }
+    ],
+    "defaults": {
+      "duration": 4,
+      "step": 0.01
+    },
+    "assumptions": [
+      "每轮固定角度，从静止释放。",
+      "木块质量为 1 kg，g = 9.81 m/s²。摩擦均匀，动摩擦系数为静摩擦系数的 75%。"
+    ],
+    "boundary": [
+      "沿斜面向下为正，木块前缘到达斜面末端（滑行 2.4 m）时结束记录。"
+    ],
+    "limits": [
+      "临界角处从静止释放时保持静止。",
+      "每轮斜面固定在 0° 到 60°，木块始终贴着斜面且不会翻滚。",
+      "终点速度是木块到达末端瞬间的速度。"
+    ],
+    "goals": [
+      "调节角度和粗糙度，从静止释放，比较何时起滑和滑动时的速度。"
+    ],
+    "channels": [
+      {
+        "key": "speed",
+        "label": "沿斜面速度",
+        "unit": "m/s",
+        "group": "速度"
+      },
+      {
+        "key": "distance",
+        "label": "滑行距离",
+        "unit": "m",
+        "group": "距离"
+      },
+      {
+        "key": "acceleration",
+        "label": "沿斜面加速度",
+        "unit": "m/s²",
+        "group": "加速度"
+      },
+      {
+        "key": "driveForce",
+        "label": "下坡重力分量",
+        "unit": "N",
+        "group": "力"
+      },
+      {
+        "key": "frictionForce",
+        "label": "上坡摩擦力",
+        "unit": "N",
+        "group": "力"
+      },
+      {
+        "key": "staticLimit",
+        "label": "静摩擦力上限",
+        "unit": "N",
+        "group": "力"
+      }
+    ],
+    "measurements": [
+      {
+        "key": "criticalAngle",
+        "label": "临界角",
+        "unit": "rad",
+        "displayUnit": "°"
+      },
+      {
+        "key": "slipTime",
+        "label": "起滑时刻",
+        "unit": "s"
+      },
+      {
+        "key": "endTime",
+        "label": "到达末端时刻",
+        "unit": "s"
+      },
+      {
+        "key": "peakSpeed",
+        "label": "本轮最高速度",
+        "unit": "m/s"
+      }
+    ],
+    "status": "validated",
+    "presets": []
+  },
+  {
+    "id": "small_angle_pendulum",
+    "version": "1.0.0",
+    "title": "Simple pendulum",
+    "physics": [
+      "small-angle approximation",
+      "simple harmonic motion",
+      "period scaling"
+    ],
+    "equations": [
+      "θ'' = −(g/L)θ",
+      "E = ½mL²θ̇² + ½mgLθ²",
+      "r⃗ = (L sin θ, −L cos θ, 0) relative to the pivot"
+    ],
+    "fields": [
+      {
+        "key": "length",
+        "label": "Length",
+        "unit": "m",
+        "min": 0.18,
+        "max": 5,
+        "default": 1
+      },
+      {
+        "key": "mass",
+        "label": "Bob mass",
+        "unit": "kg",
+        "min": 0.01,
+        "max": 20,
+        "default": 1
+      },
+      {
+        "key": "gravity",
+        "label": "Gravity",
+        "unit": "m/s²",
+        "min": 0.5,
+        "max": 40,
+        "default": 9.81
+      },
+      {
+        "key": "angle",
+        "label": "Initial angle",
+        "unit": "rad",
+        "min": -0.2,
+        "max": 0.2,
+        "default": 0.17,
+        "initial": true
+      },
+      {
+        "key": "angularVelocity",
+        "label": "Initial angular speed",
+        "unit": "rad/s",
+        "min": -2,
+        "max": 2,
+        "default": 0,
+        "initial": true
+      }
+    ],
+    "defaults": {
+      "duration": 10,
+      "step": 0.01
+    },
+    "assumptions": [
+      "Massless rigid length and point bob",
+      "No damping",
+      "Use sin θ ≈ θ in the equation of motion"
+    ],
+    "boundary": [
+      "Pivot fixed and motion confined to a vertical plane"
+    ],
+    "limits": [
+      "Predicted oscillation amplitude at most 0.20 rad",
+      "Mechanical energy uses quadratic small-angle potential",
+      "Period is measured after three consecutive zero crossings",
+      "Large-angle and damped motion require other models"
+    ],
+    "goals": [
+      "Measure how pendulum length changes the oscillation period"
+    ],
+    "channels": [
+      {
+        "key": "angle",
+        "label": "Angle",
+        "unit": "rad",
+        "group": "Position"
+      },
+      {
+        "key": "angularVelocity",
+        "label": "Angular velocity",
+        "unit": "rad/s",
+        "group": "Velocity"
+      },
+      {
+        "key": "angularAcceleration",
+        "label": "Angular acceleration",
+        "unit": "rad/s²",
+        "group": "Acceleration"
+      },
+      {
+        "key": "energy",
+        "label": "Mechanical energy",
+        "unit": "J",
+        "group": "Energy"
+      },
+      {
+        "key": "bobX",
+        "label": "Bob x",
+        "unit": "m",
+        "group": "Bob position"
+      },
+      {
+        "key": "bobY",
+        "label": "Bob y relative to pivot",
+        "unit": "m",
+        "group": "Bob position"
+      }
+    ],
+    "measurements": [
+      {
+        "key": "period",
+        "label": "Measured period",
+        "unit": "s"
+      }
+    ],
+    "status": "validated",
+    "presets": []
+  }
+]
