@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\caption{Spatial challenge first-attempt response coverage and resource use. Any text response counts toward coverage, including a bounded refusal. Token totals include only requests with reported usage.}
+\label{tab:spatial}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Responses & Calls & Reported tokens & Mean API wait (s) \\
+\midrule
+A, prompt-only & 30/40 & 40 & 59,702 & 18.82 \\
+B, structured execution & 39/40 & 75 & 347,495 & 12.14 \\
+\bottomrule
+\end{tabular}
+\end{table}
+All 40 questions have a first-attempt record for each method. The study used 115 requests under the 120-request cap. The ledger recorded 6 calls without an HTTP response and 4 responses that did not contain a complete answer. Token usage was available on 34/40 A calls and 75/75 B calls. The timing and coverage in \cref{tab:spatial} describe this provider run. In particular, waiting time on failed requests contributes to the average.
+
+Method B produced 40/40 schema-valid plans and 35/40 verified responses. Among the 36 questions that required execution, 35 produced new independently verified runs with the requested settings and comparison. This count includes any verified execution recorded before an explanation error. All 45 of the 45 generated trajectories passed the independent physics check. Answer-level accuracy on this dataset awaits independent scoring.

@@ -1,0 +1,107 @@
+{
+  "design": {
+    "id": "pendulum-length",
+    "question": "为什么单摆的摆长越长，周期越长？",
+    "goal": "在小角近似的有效范围内，改变摆长并从真实轨迹的零交叉测量周期。",
+    "modelId": "small_angle_pendulum",
+    "law": "对小角度单摆，周期与摆长平方根成正比；质量不出现在角加速度方程中。",
+    "equations": [
+      "dθ/dt = v",
+      "dv/dt = -(g/L) θ"
+    ],
+    "assumptions": [
+      "No damping",
+      "Maximum angular amplitude at most 0.20 rad",
+      "Small-angle linear dynamics"
+    ],
+    "boundary": [
+      "Fixed pivot and constant length in a vertical plane"
+    ],
+    "controls": [
+      "angle",
+      "angularVelocity",
+      "mass",
+      "gravity",
+      "duration",
+      "step"
+    ],
+    "baseValues": {
+      "length": 1,
+      "angle": 0.17,
+      "angularVelocity": 0,
+      "mass": 1,
+      "gravity": 9.81
+    },
+    "observables": [
+      "period"
+    ],
+    "comparison": {
+      "field": "length",
+      "value": 2.25,
+      "metric": "period",
+      "expectation": "increase",
+      "tolerance": 0.00001
+    },
+    "acceptance": [
+      "Model-verified length, mass and gravity trends",
+      "Independent harmonic solution agrees with the measured period",
+      "Actual mesh radius and angular position agree with the physics"
+    ]
+  },
+  "config": {
+    "selected": "small_angle_pendulum",
+    "comparison": null,
+    "specs": {
+      "small_angle_pendulum": {
+        "id": "39dfc0dc-2ca3-4455-996b-b8b983a2830d",
+        "question": "为什么单摆的摆长越长，周期越长？",
+        "model": {
+          "id": "small_angle_pendulum",
+          "version": "1.0.0"
+        },
+        "parameters": {
+          "length": 1,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "units": {
+          "duration": "s",
+          "step": "s",
+          "length": "m",
+          "mass": "kg",
+          "gravity": "m/s²",
+          "angle": "rad",
+          "angularVelocity": "rad/s"
+        },
+        "initial": {
+          "angle": 0.17,
+          "angularVelocity": 0
+        },
+        "solver": {
+          "duration": 10,
+          "step": 0.01
+        },
+        "boundary": [
+          "Pivot fixed and motion confined to a vertical plane"
+        ],
+        "assumptions": [
+          "Massless rigid length and point bob",
+          "No damping",
+          "Use sin θ ≈ θ in the equation of motion"
+        ],
+        "goals": [
+          "在小角近似的有效范围内，改变摆长并从真实轨迹的零交叉测量周期。",
+          "Measure how pendulum length changes the oscillation period"
+        ],
+        "measurements": [
+          "period"
+        ]
+      }
+    },
+    "control": {
+      "key": "length",
+      "value": 2.25,
+      "id": "9c7df2cf-0765-42f7-9679-df5a942e1de5"
+    }
+  }
+}

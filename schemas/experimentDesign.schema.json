@@ -1,0 +1,162 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,63}$"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1200
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1200
+    },
+    "modelId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,63}$"
+    },
+    "law": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1200
+    },
+    "equations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 1200
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 1200
+      }
+    },
+    "boundary": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 1200
+      }
+    },
+    "controls": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 40,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,79}$"
+      }
+    },
+    "baseValues": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,79}$"
+      },
+      "additionalProperties": {
+        "type": "number"
+      },
+      "maxProperties": 40
+    },
+    "observables": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,79}$"
+      }
+    },
+    "comparison": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "field": {
+              "type": "string",
+              "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,79}$"
+            },
+            "value": {
+              "type": "number"
+            },
+            "metric": {
+              "type": "string",
+              "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,79}$"
+            },
+            "expectation": {
+              "enum": [
+                "increase",
+                "decrease",
+                "equal"
+              ]
+            },
+            "tolerance": {
+              "type": "number",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "field",
+            "value",
+            "metric",
+            "expectation",
+            "tolerance"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "acceptance": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 1200
+      }
+    }
+  },
+  "required": [
+    "id",
+    "question",
+    "goal",
+    "modelId",
+    "law",
+    "equations",
+    "assumptions",
+    "boundary",
+    "controls",
+    "baseValues",
+    "observables",
+    "comparison",
+    "acceptance"
+  ],
+  "additionalProperties": false
+}

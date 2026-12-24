@@ -1,0 +1,198 @@
+\documentclass{article}
+\usepackage[preprint]{neurips_2024}
+\makeatletter
+\renewcommand{\@noticestring}{C14 NLP course project report.}
+\makeatother
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,subcaption,booktabs,microtype}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\definecolor{artifactred}{HTML}{911A38}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=artifactred,
+  pdfauthor={Chang Yi},pdftitle={Physics Experiment Agent}}
+\input{lab-access.tex}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{.88}
+\renewcommand{\textfraction}{.10}
+\raggedbottom
+
+
+\title{Physics Experiment Agent\\Language-Controlled 3D Experiments with Verified Simulation}
+\author{Chang Yi \\ C14 $\cdot$ NLP Final Project}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Physics Experiment Agent turns natural-language requests into inspectable experiments. A language model proposes typed actions, deterministic solvers generate trajectories, and independent physical checks gate publication to the browser. On 110 held-out questions, a prompt-only baseline answered 106 correctly and the structured agent answered 105 correctly. The paired difference was $-0.91$ percentage points (95\% session-cluster bootstrap interval $[-5.66,3.74]$). On a separate 40-question spatial challenge, the agent produced independently verified runs with the intended configuration on 35 of 36 execution tasks. We further characterize four spatial models with 186 local simulations. The scope includes oblique launches, coupled modes, conical motion, ramp boundaries, and output sampling. The verifier flagged all 16 injected trace defects and accepted all four intact controls. The results quantify the cost and reliability of producing executable evidence alongside answers.
+\end{abstract}
+
+\section{Introduction}
+Consider a student asking where an obliquely launched block leaves an inclined ramp after the coefficient of friction changes. To execute the comparison, a system must identify the model, retain the untouched initial conditions, compute both trajectories, and locate the first ramp boundary crossed. Each reported measurement needs a traceable trial. The language interface should expose ambiguity and unsupported physical assumptions before creating a run.
+
+We ask three questions. \textbf{RQ1} examines how natural language can specify a repeatable physical experiment. \textbf{RQ2} compares answer correctness and inference cost for prompt-only and structured methods and measures where execution fails. \textbf{RQ3} examines whether the execution interface supports genuinely spatial trajectories, controlled comparisons, and an authorized extension beyond the original registry. Our contributions comprise a typed language-to-simulation pipeline, a frozen paired comparison, and spatial execution studies with deterministic controls. The interactive artifact exposes the same trajectories used for verification and measurement. \LabAccess
+
+\section{Related Work}
+\paragraph{Interactive physics laboratories.}
+PhET links model manipulation to visual feedback and instrument-like measurements \citep{perkins2006phet}. A controlled study used a circuit simulation in place of particular laboratory equipment \citep{finkelstein2005virtual}, while \citet{dejong2013laboratories} describe complementary uses of physical and virtual laboratories. Our study evaluates experiment specification and execution through language. It collects no learner outcomes.
+
+\paragraph{Tool use and structured generation.}
+PAL delegates calculation to a program runtime, ReAct interleaves reasoning with environment actions, and Toolformer learns tool invocation through self-supervision \citep{gao2023pal,yao2023react,schick2023toolformer}. We use inference-time planning over a fixed registry of unit-aware actions. Grammar constraints can enforce an output form while a model decodes \citep{geng2023grammar}. Our runtime checks submitted plans against the schema and current state, then measures whether execution achieves the intended configuration. The stateful and abstention tasks in BFCL motivate similar distinctions between a legal call, a correct call, and an appropriate decision to abstain \citep{patil2025bfcl}.
+
+\paragraph{Numerical evidence.}
+Computational verification asks whether an implementation solves its specified model \citep{oberkampf2002verification}. Our trace checks use separate analytic or numerical references and physical invariants under bounded model assumptions. Two cases where the reference matters are constrained motion and locating events between samples \citep{andersen1983rattle,shampine2000event}.
+
+\section{Task and Method}
+\subsection{Task Definition}
+Let $q_t$ be a request at turn $t$, and let $s_t$ contain the model identifier, parameters, initial conditions, solver settings, and any verified history. A request may ask for a new simulation, a controlled comparison, a measurement, an explanation, or an adjustment followed by another measurement. The expected response couples correct interpretation with a grounded answer and an appropriate action when the method supports tools. A controlled comparison changes one named setting and holds other inputs fixed.
+
+\subsection{Method}
+Method A answers in text from $q_t$, the common experimental context, and its own prior conversation. Method B produces a typed ActionPlan whose actions can select a model, edit parameters and initial conditions, execute a trial, or query an existing run. The planner can also ask for clarification, reject an invalid request, or report a model outside the registry. The runtime checks the schema, units, ranges, and model compatibility. A deterministic worker executes admissible actions and assigns run IDs to traces. Independent validators check each trace before publication. The scene, plots and exports use those samples, and an explanation pass consumes the checked measurements and run references. A failed check preserves the last verified run in the workbench. \Cref{fig:pipeline} shows the acceptance and rejection paths.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{figures/verified-experiment-workflow.pdf}
+  \caption{Language-to-experiment workflow adapted from the upper Methodology panel of the poster. The pendulum request follows the solid path through planning, checks, and publication. Dashed paths route failed checks to the publication guard. With the same gravity and initial conditions, the archived runs give periods of 2.006 and 4.012\,s for lengths of 1 and 4\,m.}
+  \label{fig:pipeline}
+\end{figure}
+
+An unsupported mechanism can trigger a handoff. The separate Skill workflow develops a candidate model, an independent reference and a browser scene. Registration follows physical and browser acceptance. An incline-friction implementation passed that workflow in an earlier, authorized transfer case. Its development outcome is separate from both A/B answer experiments.
+
+\subsection{Spatial Models}
+Coordinates use upward $y$ and horizontal $x,z$. The renderer binds measured positions to sphere, rod, spring, or ramp meshes and allows orbiting the same trajectory. Each model covers a specific idealization.
+
+\paragraph{Fall and rebound.}
+During a flight, $x=v_{x0}t+a_xt^2/2$, $z=v_{z0}t$ and vertical motion is ballistic. At a smooth horizontal floor, the outgoing normal velocity satisfies $v_y^+=-e v_y^-$, with a documented rest cutoff. Horizontal velocity is continuous across impact. A constant external acceleration $a_x$ allows oblique driven paths. The vertical reference checks event times and restitution, and independent horizontal kinematics checks signed impact positions and ranges. Zero restitution models a contact without rebound.
+
+\paragraph{Coupled springs.}
+Two point masses in microgravity move relative to static equilibrium with ideal linear vector springs. Let $\mathbf q_i\in\mathbb R^3$ denote each displacement. Then
+\[
+m_1\ddot{\mathbf q}_1=-(k_1+k_c)\mathbf q_1+k_c\mathbf q_2,\qquad
+m_2\ddot{\mathbf q}_2=k_c\mathbf q_1-(k_2+k_c)\mathbf q_2 .
+\]
+A numerical trajectory is checked against analytic, mass-weighted normal modes independently for each coordinate. The check includes energy above equilibrium. The ideal springs have zero natural length and represent a bounded model of isotropic coupling.
+
+\paragraph{Spherical pendulum.}
+For pivot-relative position $\mathbf r$, velocity $\mathbf v$ and gravitational acceleration $\mathbf g$, the solver integrates
+\[
+\ddot{\mathbf r}=\mathbf g-\frac{\mathbf g\cdot\mathbf r+\mathbf v\cdot\mathbf v}{L^2}\mathbf r .
+\]
+An independent constrained velocity Verlet reference checks trajectory components. Further checks include rod length, mechanical energy and vertical angular momentum $m(zv_x-xv_z)$. With nonzero transverse launch speed the bob can trace a spherical path, including conical motion for compatible initial conditions.
+
+\paragraph{Incline friction.}
+The block moves in the ramp's tangent plane, with two signed velocity components. If released from rest, it stays at rest for $\tan\theta\leq\mu_s$. A moving block experiences kinetic friction opposing its full tangent velocity, with $\mu_k=0.75\mu_s$. Integrating downhill and transverse motion determines the first exit from a 2.4 m by 1.6 m ramp. The independent reference applies analytic motion for purely downhill travel and midpoint integration for oblique motion. This model reports the side or bottom exit and ends the record at that edge.
+
+\begin{figure}[!htbp]
+\centering
+\begin{subfigure}{.48\linewidth}\includegraphics[width=\linewidth]{figures/spatial_projectile-scene.png}\caption{Driven fall and rebound}\end{subfigure}\hfill
+\begin{subfigure}{.48\linewidth}\includegraphics[width=\linewidth]{figures/spatial_springs-scene.png}\caption{Two masses and three vector springs}\end{subfigure}\\[4pt]
+\begin{subfigure}{.48\linewidth}\includegraphics[width=\linewidth]{figures/spherical_pendulum-scene.png}\caption{Spherical pendulum}\end{subfigure}\hfill
+\begin{subfigure}{.48\linewidth}\includegraphics[width=\linewidth]{figures/spatial_incline-scene.png}\caption{Oblique motion on a finite ramp}\end{subfigure}
+\caption{Captures of the four spatial experiments in independent headless Chromium. Lines show solver-generated paths, and the visible objects are shown at 0.25 s.}
+\label{fig:cases}
+\end{figure}
+
+\section{Experimental Setup}
+\subsection{Datasets}
+The original held-out evaluation contains 110 questions over 95 paired sessions and five bounded model strata. It has 80 one-turn and 15 two-turn sessions. A separate developer-authored spatial challenge contains 40 questions over 32 sessions, with 10 questions per spatial model and an even English/Chinese split. Each spatial model has six one-turn sessions and two two-turn sessions. The tasks include multiple simultaneous edits, unit conversion, controlled changes, signed positions, short recording windows, and unsupported conditions. Follow-up prompts test retention of earlier settings and access to prior runs. The new challenge uses development data and a separate results ledger.
+
+\subsection{Evaluation Protocol}
+Both methods receive the same question and common starting context with isolated conversation histories. The original common-task scores come from a single external ChatGPT review session using frozen criteria. We report the paired difference $B-A$ and a 95\% bootstrap interval that resamples whole sessions to keep follow-up turns together. The exact McNemar result \citep{mcnemar1947sampling} summarizes discordant question pairs and is descriptive where pairs share a session. For the spatial challenge we report response coverage, execution health, and verification. Configuration matches require the intended model and settings and retention of untouched fields. Blinded responses and a reference key support independent answer-level grading. Engineering counts include missing and failed responses.
+
+\subsection{Baselines and Implementation}
+Method A is prompt-only. Method B uses the planner, local simulator, verifier and evidence-based explanation. Both methods use Crazyrouter gpt-5.5 with low reasoning effort and up to 1{,}800 completion tokens per request. Calls are serial, non-streaming and first-attempt. The spatial run has a separate cap of 120 generation calls. TypeScript implements the contracts and physics, React and Three.js implement the lab, and Playwright tests the actual WebGL mesh positions and camera. The project uses pretrained inference with no training step.
+
+\subsection{Controlled Physics and Verifier Tests}
+The offline experiments assess properties of the registered models with controlled inputs. We cross two factors per model and keep remaining settings fixed within each grid (\cref{tab:sweep-design}). The fall grid crosses restitution with horizontal drive. The spring grid crosses coupling stiffness with mass 2. The pendulum grid crosses initial tilt with the tangential launch speed normalized by the circular-orbit condition. At initial tilt $\theta_0$ the theoretical conical speed is
+\[
+v_c=\sin\theta_0\sqrt{\frac{gL}{\cos\theta_0}} .
+\]
+The ramp grid crosses angle with lateral launch speed. For each angle, the coarse grid brackets a bottom-to-side switch with 1.2 and 1.6 m/s. Ten local bisection steps refine each bracket, with the two endpoint classifications preserved. These grids use the posted model assumptions and their model-specific verifiers.
+
+We also vary the saved sample interval over 5, 10, 20 and 40 ms at each model's default physical settings. We compare output quantities to their values at 5 ms. The registered solvers retain their internal stepping rules. Finally, we obtain four intact trajectories and create four modified copies of each. The defects are a duplicate time stamp, a 0.02 m position perturbation, a 0.05 m/s velocity perturbation, and a 0.08 perturbation of one model summary in its native SI unit. Position and velocity changes affect a single interior sample. Summary changes affect impact position, high-mode frequency, initial energy or exit speed, respectively.
+
+\input{sweep-design-table.tex}
+
+\section{Results and Analysis}
+\subsection{Original Held-out Comparison}
+\input{heldout-model-table.tex}
+A answered 106/110 questions correctly (96.36\%) and B answered 105/110 correctly (95.45\%). Both answered 102 correctly, A alone answered four correctly, B alone answered three correctly, and neither answered one correctly. The paired difference of $-0.91$ percentage points had a 95\% session-cluster interval of $[-5.66,3.74]$ points. The exact two-sided McNemar result was $p=1.00$. The comparisons by model in \cref{tab:heldout-models} have 22 questions each and should be read descriptively.
+
+In the original structured run, 107/110 plans passed schema validation, 89/90 ready plans executed and 84/85 new-run tasks completed. All 93 new trajectories passed independent verification. All 89 recorded numeric-citation checks passed. The denominators vary because each metric assesses a different stage.
+
+\input{heldout-diagnostics.tex}
+Both methods completed all 15 two-turn sessions and all questions tagged for parameter edits or unit conversion. Illegal and unsupported requests exposed more variation (\cref{tab:capabilities}). Tags overlap and several categories are small. Language compliance was 100/110 for A and 95/110 for B, giving 96/110 and 94/110 when a response had to satisfy both the semantic and language criteria.
+
+\subsection{Spatial Challenge}
+\input{spatial-results.tex}
+
+\input{spatial-model-table.tex}
+
+\Cref{tab:spatial-models} shows that the 10 missing prompt-only responses occurred in the spring, pendulum, and incline strata. B's missing response followed selection of the older free-fall comparison, whose trace lacks a signed horizontal impact coordinate.
+
+\subsection{Physical Sensitivity and Ramp Boundary}
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{figures/spatial-parameter-sweeps.pdf}
+  \caption{Controlled spatial experiments. (A) First-impact horizontal position against applied $x$ acceleration. The six restitution settings coincide at first contact. (B) Frequency gap against coupling stiffness, with a band from minimum to maximum across five tested masses. (C) Peak-to-peak sampled tilt against normalized launch speed. The band spans five tested initial tilts, and the conical condition is at a ratio of one. (D) Midpoints of local bottom-to-side exit brackets. Bracket widths are below 0.0004 m/s and the point diameters exceed the bracket widths.}
+  \label{fig:sweeps}
+\end{figure}
+All 170 sweep and refinement trajectories passed the independent model checks. In fall and rebound, first contact occurred at 0.819 s in every configuration. The horizontal impact position moved from 0.796 to 2.809 m as the drive changed from $-3$ to $+3$ m/s$^2$. The restitution coefficient acts at impact, so changing it affected rebound height while leaving both first-contact quantities unchanged. The normalization of the rebound apex by $e^2$ for positive $e$ gave approximately 2.818 m throughout the tested grid.
+
+At a second mass of 1.5 kg, increasing the coupling from 1 to 32 N/m increased the frequency gap from 0.047 to 0.771 Hz. The envelope in \cref{fig:sweeps} shows the effect of mass on that gap. The pendulum sweep reached its minimum tilt span at the theoretical conical speed for all five starting tilts. Here the sampled span was below $10^{-6}$ degrees. This residual describes numerical behavior for the ideal conical initial conditions.
+
+All five coarse incline slices exited at the bottom through 1.2 m/s of lateral launch speed and at the side from 1.6 m/s upward. The refined brackets reveal more of the dependence on angle. The midpoint fell from approximately 1.494 m/s at $28^\circ$ to 1.430 m/s at $44^\circ$. At the fixed friction and initial downhill speed used here, the switch can be located within 0.0004 m/s on the tested brackets. That width describes the search resolution within the model. \Cref{tab:ramp-brackets} provides the actual interval endpoints.
+
+\subsection{Output Sampling and Fault Detection}
+\input{sampling-table.tex}
+\input{integrity-table.tex}
+All 16 sample-interval configurations verified. The saved first apex and exit time were invariant at the tested intervals for the selected fall and ramp conditions. Both solvers explicitly record physical events. The reported pendulum extremum changed by $1.39\times10^{-6}$ rad because the maximum is taken over the saved samples. The tested spring final speed varied by less than $3.0\times10^{-10}$ m/s. \Cref{tab:sampling} quantifies output sensitivity for those four cases.
+
+The verifier accepted every intact control and flagged all 16 injected defects (\cref{tab:integrity}). Duplicate timestamps failed the structural checks, while the physically altered samples and summaries failed model-specific checks. The experiment tests defined perturbation sizes and channels. Broader perturbation families and smaller changes around the verifier tolerances remain outside its coverage.
+
+\subsection{Failure Modes and Efficiency}
+The original B method had three schema failures and one execution failure. Its total token use was $6.34\times$ A's, and mean cumulative API waiting time per question was $1.70\times$ A's. The comparison includes planning and explanation waits and excludes the browser. A schema-valid plan can still address the wrong physical model. In the spatial study, missing and slow prompt-only responses contributed to measured latency, so those means describe this provider session.
+
+The original assessor found numerical coverage of 145/145 for A and 143/145 for B. \Cref{tab:numeric-fields} reports error on fields available for both methods, separated by unit. These values reflect reported answers against references and depend on rounding and which fields both methods supplied. Solver precision requires a separate numerical analysis.
+
+\input{numeric-field-table.tex}
+
+\section{Discussion}
+\paragraph{Accuracy and execution.}
+Both methods were above 95\% on the original semantic criterion. The paired interval includes effects in either direction. The study had no prespecified equivalence margin. The original questions include bounded analytic cases, where a text answer can earn full credit without computing an interactive trajectory. Structured execution provides another outcome: the same run supports a scene, numeric measurements, and evidence that another reader can reproduce. It also adds failure points at plan parsing, model selection, tool execution, and answer composition, as well as inference cost.
+
+\paragraph{Verification and scope.}
+A trajectory can satisfy its physical checks while the plan targets the wrong model, as the spatial impact case illustrates. Fidelity therefore depends on both intent resolution and verification under stated assumptions. Spatial conditions such as transverse launches provide direct tests of geometry and event handling. The earlier incline-friction extension demonstrates an authorized registration pathway in one case. A systematic study across unseen domains would require additional transfers and independent review.
+
+\paragraph{Limitations.}
+The original estimates cover five bounded strata, 95 paired sessions, and one external reviewer. The spatial study uses developer-authored cases and awaits external answer scoring. Reported latencies depend on the provider and first-attempt protocol. The offline perturbations cover four specified defect classes, and the physical checks establish consistency with modeled assumptions. Classroom effectiveness and use with physical laboratory equipment remain unmeasured.
+
+\section{Conclusion}
+Physics Experiment Agent uses verified runs to connect language requests with inspectable three-dimensional motion. The held-out comparison quantifies the answer-level performance and resource costs of that design. The spatial challenge demonstrates its execution reach, and local controls characterize physical responses, event boundaries, and the behavior of independent checks. Together these results motivate reporting answer accuracy alongside the provenance and reproducibility of the experiment a system actually performs.
+
+\section*{Reproducibility Checklist}
+\begin{itemize}
+\item \textbf{Evidence.} The frozen research archive preserves original held-out and spatial first responses. The release includes aggregate held-out scores, spatial inputs and references, the offline sweep results, and compressed verified trajectories for the local controls.
+\item \textbf{Execution.} The browser artifact re-executes four curated spatial comparisons and checks the resulting runs independently. It supports scrubbing, visual inspection, and JSON and CSV downloads. It uses static inputs and needs no inference service.
+\item \textbf{Environment.} The dependency lockfile records the TypeScript, React, Three.js, and Playwright versions. The project runs on Node 24.
+\end{itemize}
+
+\section*{Acknowledgment}
+This report was prepared for the NLP course final project, Track C14.
+
+\section*{Contribution}
+Chang Yi is the named author of the course submission. The manuscript, implementation and evaluation artifacts were prepared with Codex assistance.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\appendix
+\section{Ramp Refinement and Reproduction}
+\input{ramp-brackets.tex}
+The coarse ramp grid held the initial downhill speed at 0.8 m/s and the static friction coefficient at 0.45. With no rotation or post-edge flight, exit type is defined by the first boundary crossed by the center of the block. The refined experiments start from the reported bottom and side brackets. Each midpoint choice and its simulation receipt are included in the machine-readable archive. The brackets apply to the specified frictional-plane model at the tested launch conditions.
+
+The offline runner is \path{scripts/spatial-paper-experiments.ts}. Its archive contains every attempted configuration, model version, verification report, and run identifier. \path{scripts/render-spatial-paper.py} regenerates the tables and SVG figures. The vector PDFs in the manuscript are native PDF exports of those SVGs.
+The release records the evidence and execution settings together to support regeneration of the results \citep{sandve2013reproducibility}.
+\end{document}
+

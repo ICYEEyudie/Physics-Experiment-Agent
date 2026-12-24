@@ -1,0 +1,104 @@
+{
+  "config": {
+    "selected": "spatial_springs",
+    "comparison": null,
+    "specs": {
+      "spatial_springs": {
+        "id": "spatial40-s02",
+        "question": "3D coupled springs",
+        "model": {
+          "id": "spatial_springs",
+          "version": "1.0.0"
+        },
+        "parameters": {
+          "m1": 0.9,
+          "m2": 1.8,
+          "k1": 8,
+          "k2": 15,
+          "kc": 4
+        },
+        "units": {
+          "duration": "s",
+          "step": "s",
+          "m1": "kg",
+          "m2": "kg",
+          "k1": "N/m",
+          "k2": "N/m",
+          "kc": "N/m",
+          "x1": "m",
+          "y1": "m",
+          "z1": "m",
+          "x2": "m",
+          "y2": "m",
+          "z2": "m",
+          "vx1": "m/s",
+          "vy1": "m/s",
+          "vz1": "m/s",
+          "vx2": "m/s",
+          "vy2": "m/s",
+          "vz2": "m/s"
+        },
+        "initial": {
+          "x1": 0.3,
+          "y1": 0.13,
+          "z1": -0.2,
+          "x2": -0.1,
+          "y2": -0.12,
+          "z2": 0.22,
+          "vx1": 0,
+          "vy1": 0.45,
+          "vz1": 0.36,
+          "vx2": 0.17,
+          "vy2": 0,
+          "vz2": 0
+        },
+        "solver": {
+          "duration": 8,
+          "step": 0.02
+        },
+        "boundary": [
+          "Two fixed end supports, no collisions, damping or hard stops."
+        ],
+        "assumptions": [
+          "Two point masses, three ideal zero-natural-length vector springs, fixed supports in microgravity.",
+          "x1/y1/z1 and x2/y2/z2 are displacements from each mass’s equilibrium. Same stiffness in every direction."
+        ],
+        "goals": [
+          "Excite more than one direction and compare frequencies, component motion and energy transfer."
+        ],
+        "measurements": [
+          "frequencyLow",
+          "frequencyHigh",
+          "energyInitial",
+          "finalSpeed2"
+        ]
+      }
+    },
+    "control": {
+      "key": "kc",
+      "value": 19,
+      "id": "ed78a382-e152-4654-aaea-8f759cfc5a78"
+    }
+  },
+  "evidence": {
+    "itemId": "S02-1",
+    "archivedRunIds": [
+      "08ba94e5-ca4b-4448-bbd0-15347b957bec",
+      "eee96b6a-6f4c-4fbb-8ee6-cd5ff9dc9ecc"
+    ],
+    "summary": [
+      {
+        "frequencyLow": 0.46424498664577796,
+        "frequencyHigh": 0.6241708234969733,
+        "energyInitial": 2.1068550000000004,
+        "finalSpeed2": 0.34760475568342725
+      },
+      {
+        "frequencyLow": 0.4644588833757002,
+        "frequencyHigh": 1.011260583602781,
+        "energyInitial": 5.098605000000001,
+        "finalSpeed2": 0.6695125433814698
+      }
+    ]
+  }
+}

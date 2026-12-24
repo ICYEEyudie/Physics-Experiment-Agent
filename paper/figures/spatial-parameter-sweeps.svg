@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" font-family="Helvetica Neue, Arial, sans-serif" font-weight="500" text-rendering="optimizeLegibility">
+<title>spatial parameter sweeps</title><defs><marker id="arrow-ink" markerWidth="7" markerHeight="7" refX="5.3" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L5.3,3.5 L1,6" fill="none" stroke="#232323" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-red" markerWidth="7" markerHeight="7" refX="5.3" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L5.3,3.5 L1,6" fill="none" stroke="#a51c35" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-gray" markerWidth="7" markerHeight="7" refX="5.3" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L5.3,3.5 L1,6" fill="none" stroke="#505050" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="0" y="0" width="900" height="600" rx="0" fill="#ffffff" stroke-width="1"/>
+<line x1="448" y1="14" x2="448" y2="589" stroke="#e8e5e5" stroke-width="1"/>
+<line x1="14" y1="299" x2="884" y2="299" stroke="#e8e5e5" stroke-width="1"/>
+<text x="10" y="29" font-size="22" font-weight="750" fill="#a51c35">A</text>
+<text x="43" y="29" font-size="22" font-weight="720" fill="#232323">Impact location</text>
+<line x1="77" y1="234.0" x2="417" y2="234.0" stroke="#e8e5e5" stroke-width="1"/>
+<text x="69" y="239.0" font-size="16" font-weight="450" fill="#505050" text-anchor="end">0</text>
+<line x1="77" y1="182.78787878787878" x2="417" y2="182.78787878787878" stroke="#e8e5e5" stroke-width="1"/>
+<text x="69" y="187.78787878787878" font-size="16" font-weight="450" fill="#505050" text-anchor="end">1</text>
+<line x1="77" y1="131.57575757575756" x2="417" y2="131.57575757575756" stroke="#e8e5e5" stroke-width="1"/>
+<text x="69" y="136.57575757575756" font-size="16" font-weight="450" fill="#505050" text-anchor="end">2</text>
+<line x1="77" y1="80.36363636363635" x2="417" y2="80.36363636363635" stroke="#e8e5e5" stroke-width="1"/>
+<text x="69" y="85.36363636363635" font-size="16" font-weight="450" fill="#505050" text-anchor="end">3</text>
+<line x1="92.45454545454544" y1="234" x2="92.45454545454544" y2="240" stroke="#505050" stroke-width="0.8"/>
+<text x="92.45454545454544" y="257" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">−3</text>
+<line x1="169.72727272727272" y1="234" x2="169.72727272727272" y2="240" stroke="#505050" stroke-width="0.8"/>
+<text x="169.72727272727272" y="257" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">−1.5</text>
+<line x1="247.0" y1="234" x2="247.0" y2="240" stroke="#505050" stroke-width="0.8"/>
+<text x="247.0" y="257" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">0</text>
+<line x1="324.27272727272725" y1="234" x2="324.27272727272725" y2="240" stroke="#505050" stroke-width="0.8"/>
+<text x="324.27272727272725" y="257" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">1.5</text>
+<line x1="401.54545454545456" y1="234" x2="401.54545454545456" y2="240" stroke="#505050" stroke-width="0.8"/>
+<text x="401.54545454545456" y="257" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">3</text>
+<line x1="77" y1="65" x2="77" y2="234" stroke="#505050" stroke-width="1"/>
+<line x1="77" y1="234" x2="417" y2="234" stroke="#505050" stroke-width="1"/>
+<text x="246" y="285" font-size="18" font-weight="550" fill="#232323" text-anchor="middle">Horizontal drive (m/s²)</text>
+<text transform="translate(27 151) rotate(-90)" font-size="18" font-weight="550" text-anchor="middle">First impact x (m)</text>
+<path d="M92.455,193.255 L169.727,167.481 L247.000,141.706 L324.273,115.932 L401.545,90.157" fill="none" stroke="#a51c35" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="92.45454545454544" cy="193.2549746739939" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="169.72727272727272" cy="167.48050683487725" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="247.0" cy="141.7060389957606" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="324.27272727272725" cy="115.93157115664395" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="401.54545454545456" cy="90.15710331752734" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<text x="92.45454545454544" y="79.33939393939394" font-size="16" font-weight="550" fill="#505050">All six restitution levels overlap</text>
+<text x="465" y="29" font-size="22" font-weight="750" fill="#a51c35">B</text>
+<text x="498" y="29" font-size="22" font-weight="720" fill="#232323">Spring mode separation</text>
+<line x1="532" y1="234.0" x2="872" y2="234.0" stroke="#e8e5e5" stroke-width="1"/>
+<text x="524" y="239.0" font-size="16" font-weight="450" fill="#505050" text-anchor="end">0</text>
+<line x1="532" y1="193.76190476190476" x2="872" y2="193.76190476190476" stroke="#e8e5e5" stroke-width="1"/>
+<text x="524" y="198.76190476190476" font-size="16" font-weight="450" fill="#505050" text-anchor="end">0.25</text>
+<line x1="532" y1="153.52380952380952" x2="872" y2="153.52380952380952" stroke="#e8e5e5" stroke-width="1"/>
+<text x="524" y="158.52380952380952" font-size="16" font-weight="450" fill="#505050" text-anchor="end">0.5</text>
+<line x1="532" y1="113.28571428571429" x2="872" y2="113.28571428571429" stroke="#e8e5e5" stroke-width="1"/>
+<text x="524" y="118.28571428571429" font-size="16" font-weight="450" fill="#505050" text-anchor="end">0.75</text>
+<line x1="532" y1="73.04761904761907" x2="872" y2="73.04761904761907" stroke="#e8e5e5" stroke-width="1"/>
+<text x="524" y="78.04761904761907" font-size="16" font-weight="450" fill="#505050" text-anchor="end">1</text>
+<line x1="542.3030303030303" y1="234" x2="542.3030303030303" y2="240" stroke="#505050" stroke-width="0.8"/>
+<text x="542.3030303030303" y="257" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">1</text>
+<line x1="614.4242424242424" y1="234" x2="614.4242424242424" y2="240" stroke="#505050" stroke-width="0.8"/>
+<text x="614.4242424242424" y="257" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">8</text>
+<line x1="676.2424242424242" y1="234" x2="676.2424242424242" y2="240" stroke="#505050" stroke-width="0.8"/>
+<text x="676.2424242424242" y="257" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">14</text>
+<line x1="758.6666666666666" y1="234" x2="758.6666666666666" y2="240" stroke="#505050" stroke-width="0.8"/>
+<text x="758.6666666666666" y="257" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">22</text>
+<line x1="861.6969696969697" y1="234" x2="861.6969696969697" y2="240" stroke="#505050" stroke-width="0.8"/>
+<text x="861.6969696969697" y="257" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">32</text>
+<line x1="532" y1="65" x2="532" y2="234" stroke="#505050" stroke-width="1"/>
+<line x1="532" y1="234" x2="872" y2="234" stroke="#505050" stroke-width="1"/>
+<text x="701" y="285" font-size="18" font-weight="550" fill="#232323" text-anchor="middle">Coupling stiffness (N/m)</text>
+<text transform="translate(482 151) rotate(-90)" font-size="18" font-weight="550" text-anchor="middle">Mode gap (Hz)</text>
+<path d="M542.303,199.482 L573.212,189.695 L614.424,171.924 L676.242,145.832 L758.667,114.820 L861.697,80.981 L861.697,113.136 L758.667,139.643 L676.242,166.037 L614.424,190.286 L573.212,209.517 L542.303,226.423 Z" fill="#f1dfe4" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M542.303,226.423 L573.212,209.517 L614.424,190.286 L676.242,166.037 L758.667,138.860 L861.697,109.927" fill="none" stroke="#a51c35" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="542.3030303030303" cy="226.42327743100572" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="573.2121212121212" cy="209.5168225240927" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="614.4242424242424" cy="190.28587273088084" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="676.2424242424242" cy="166.0371081004136" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="758.6666666666666" cy="138.85957403024287" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="861.6969696969697" cy="109.92678555232422" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<text x="552.6060606060606" y="73.04761904761907" font-size="16" font-weight="550" fill="#505050">Band spans five masses</text>
+<text x="552.6060606060606" y="92.36190476190478" font-size="16" font-weight="550" fill="#505050">Line shows 1.5 kg</text>
+<text x="10" y="329" font-size="22" font-weight="750" fill="#a51c35">C</text>
+<text x="43" y="329" font-size="22" font-weight="720" fill="#232323">Conical orbit</text>
+<line x1="77" y1="534.0" x2="417" y2="534.0" stroke="#e8e5e5" stroke-width="1"/>
+<text x="69" y="539.0" font-size="16" font-weight="450" fill="#505050" text-anchor="end">0</text>
+<line x1="77" y1="481.1875" x2="417" y2="481.1875" stroke="#e8e5e5" stroke-width="1"/>
+<text x="69" y="486.1875" font-size="16" font-weight="450" fill="#505050" text-anchor="end">10</text>
+<line x1="77" y1="428.375" x2="417" y2="428.375" stroke="#e8e5e5" stroke-width="1"/>
+<text x="69" y="433.375" font-size="16" font-weight="450" fill="#505050" text-anchor="end">20</text>
+<line x1="77" y1="375.5625" x2="417" y2="375.5625" stroke="#e8e5e5" stroke-width="1"/>
+<text x="69" y="380.5625" font-size="16" font-weight="450" fill="#505050" text-anchor="end">30</text>
+<line x1="86.06666666666666" y1="534" x2="86.06666666666666" y2="540" stroke="#505050" stroke-width="0.8"/>
+<text x="86.06666666666666" y="557" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">0</text>
+<line x1="199.40000000000003" y1="534" x2="199.40000000000003" y2="540" stroke="#505050" stroke-width="0.8"/>
+<text x="199.40000000000003" y="557" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">0.5</text>
+<line x1="312.73333333333335" y1="534" x2="312.73333333333335" y2="540" stroke="#505050" stroke-width="0.8"/>
+<text x="312.73333333333335" y="557" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">1</text>
+<line x1="403.4" y1="534" x2="403.4" y2="540" stroke="#505050" stroke-width="0.8"/>
+<text x="403.4" y="557" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">1.4</text>
+<line x1="77" y1="365" x2="77" y2="534" stroke="#505050" stroke-width="1"/>
+<line x1="77" y1="534" x2="417" y2="534" stroke="#505050" stroke-width="1"/>
+<text x="246" y="585" font-size="18" font-weight="550" fill="#232323" text-anchor="middle">Launch speed / conical speed</text>
+<text transform="translate(27 451) rotate(-90)" font-size="18" font-weight="550" text-anchor="middle">Sampled tilt span (°)</text>
+<path d="M86.067,375.922 L199.400,454.255 L290.067,517.915 L312.733,534.000 L335.400,517.829 L403.400,468.710 L403.400,512.789 L335.400,528.704 L312.733,534.000 L290.067,528.708 L199.400,507.569 L86.067,481.295 Z" fill="#f1dfe4" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="312.73333333333335" y1="534.0" x2="312.73333333333335" y2="375.5625" stroke="#505050" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M86.067,375.922 L199.400,454.255 L290.067,517.915 L312.733,534.000 L335.400,517.829 L403.400,468.710" fill="none" stroke="#a51c35" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="86.06666666666666" cy="375.9221820704941" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="199.40000000000003" cy="454.25542646733777" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="290.0666666666667" cy="517.9150619677584" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="312.73333333333335" cy="533.9999999899406" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="335.40000000000003" cy="517.8292235085971" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="403.4" cy="468.70984724603846" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<text x="201.66666666666669" y="373.45000000000005" font-size="16" font-weight="550" fill="#505050">Band spans five initial tilts</text>
+<text x="201.66666666666669" y="396.15937499999995" font-size="16" font-weight="550" fill="#505050">Line shows 30°</text>
+<text x="465" y="329" font-size="22" font-weight="750" fill="#a51c35">D</text>
+<text x="498" y="329" font-size="22" font-weight="720" fill="#232323">Ramp exit boundary</text>
+<line x1="532" y1="534.0" x2="872" y2="534.0" stroke="#e8e5e5" stroke-width="1"/>
+<text x="524" y="539.0" font-size="16" font-weight="450" fill="#505050" text-anchor="end">1.4</text>
+<line x1="532" y1="477.6666666666667" x2="872" y2="477.6666666666667" stroke="#e8e5e5" stroke-width="1"/>
+<text x="524" y="482.6666666666667" font-size="16" font-weight="450" fill="#505050" text-anchor="end">1.44</text>
+<line x1="532" y1="421.3333333333333" x2="872" y2="421.3333333333333" stroke="#e8e5e5" stroke-width="1"/>
+<text x="524" y="426.3333333333333" font-size="16" font-weight="450" fill="#505050" text-anchor="end">1.48</text>
+<line x1="532" y1="365.0" x2="872" y2="365.0" stroke="#e8e5e5" stroke-width="1"/>
+<text x="524" y="370.0" font-size="16" font-weight="450" fill="#505050" text-anchor="end">1.52</text>
+<line x1="550.8888888888889" y1="534" x2="550.8888888888889" y2="540" stroke="#505050" stroke-width="0.8"/>
+<text x="550.8888888888889" y="557" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">28</text>
+<line x1="626.4444444444445" y1="534" x2="626.4444444444445" y2="540" stroke="#505050" stroke-width="0.8"/>
+<text x="626.4444444444445" y="557" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">32</text>
+<line x1="702.0" y1="534" x2="702.0" y2="540" stroke="#505050" stroke-width="0.8"/>
+<text x="702.0" y="557" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">36</text>
+<line x1="777.5555555555555" y1="534" x2="777.5555555555555" y2="540" stroke="#505050" stroke-width="0.8"/>
+<text x="777.5555555555555" y="557" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">40</text>
+<line x1="853.1111111111111" y1="534" x2="853.1111111111111" y2="540" stroke="#505050" stroke-width="0.8"/>
+<text x="853.1111111111111" y="557" font-size="17" font-weight="450" fill="#505050" text-anchor="middle">44</text>
+<line x1="532" y1="365" x2="532" y2="534" stroke="#505050" stroke-width="1"/>
+<line x1="532" y1="534" x2="872" y2="534" stroke="#505050" stroke-width="1"/>
+<text x="701" y="585" font-size="18" font-weight="550" fill="#232323" text-anchor="middle">Ramp inclination (°)</text>
+<text transform="translate(482 451) rotate(-90)" font-size="18" font-weight="550" text-anchor="middle">Switch speed (m/s)</text>
+<path d="M550.889,401.694 L626.444,440.753 L702.000,464.409 L777.556,479.812 L853.111,491.365" fill="none" stroke="#a51c35" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="550.8888888888889" cy="401.69368489583337" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="626.4444444444445" cy="440.75292968750017" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="702.0" cy="464.4085286458332" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="777.5555555555555" cy="479.8121744791666" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<circle cx="853.1111111111111" cy="491.3649088541667" r="4.8" fill="#a51c35" stroke="#ffffff" stroke-width="0.9"/>
+<text x="702.0" y="388.94166666666683" font-size="16" font-weight="550" fill="#505050">Side exit above</text>
+<text x="541.4444444444445" y="517.1" font-size="16" font-weight="550" fill="#505050">Bottom exit below</text>
+</svg>

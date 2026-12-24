@@ -1,0 +1,124 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "runId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+    },
+    "experimentId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+    },
+    "model": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        }
+      },
+      "required": [
+        "id",
+        "version"
+      ],
+      "additionalProperties": false
+    },
+    "samples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "t": {
+            "type": "number",
+            "minimum": 0
+          },
+          "values": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,79}$"
+            },
+            "additionalProperties": {
+              "type": "number"
+            },
+            "maxProperties": 120
+          }
+        },
+        "required": [
+          "t",
+          "values"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 50001
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "t": {
+            "type": "number",
+            "minimum": 0
+          },
+          "kind": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+          },
+          "values": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,79}$"
+            },
+            "additionalProperties": {
+              "type": "number"
+            },
+            "maxProperties": 120
+          }
+        },
+        "required": [
+          "t",
+          "kind",
+          "values"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 20000
+    },
+    "summary": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,79}$"
+      },
+      "additionalProperties": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "maxProperties": 120
+    },
+    "ended": {
+      "enum": [
+        "duration",
+        "contact"
+      ]
+    }
+  },
+  "required": [
+    "runId",
+    "experimentId",
+    "model",
+    "samples",
+    "events",
+    "summary",
+    "ended"
+  ],
+  "additionalProperties": false
+}

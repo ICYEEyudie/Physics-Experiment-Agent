@@ -1,0 +1,102 @@
+{
+  "design": {
+    "id": "incline-angle",
+    "question": "把斜面抬高到多少度，木块会从静止开始滑动？",
+    "goal": "保持表面相同，对比临界角两侧的运动状态和速度曲线。",
+    "modelId": "incline_friction",
+    "law": "重力沿斜面向下的分量超过最大静摩擦力时，木块开始滑动。",
+    "equations": [
+      "N = mg cos θ，F∥ = mg sin θ",
+      "静止时 fₛ = F∥，其上限为 μₛN；θ > arctan(μₛ) 时从静止释放即滑动",
+      "滑动时 fₖ = μₖN，μₖ = 0.75μₛ，a = g(sin θ − μₖ cos θ)",
+      "沿斜面向下为正，s(0) = v(0) = 0，滑动时 v = at，s = at²/2"
+    ],
+    "assumptions": [
+      "刚性平面，每轮角度固定，忽略空气阻力和翻滚",
+      "木块质量 1 kg，重力加速度 9.81 m/s²，摩擦系数均匀且恒定"
+    ],
+    "boundary": [
+      "到达沿斜面 2.4 m 的终点或达到观察时长时结束记录",
+      "恰在临界角时，从静止释放仍保持静止"
+    ],
+    "controls": [
+      "roughness",
+      "duration",
+      "step"
+    ],
+    "baseValues": {
+      "angle": 0.3490658503988659,
+      "roughness": 0.5,
+      "duration": 4,
+      "step": 0.01
+    },
+    "observables": [
+      "criticalAngle",
+      "slipTime",
+      "endTime",
+      "peakSpeed"
+    ],
+    "comparison": {
+      "field": "angle",
+      "value": 0.6108652381980153,
+      "metric": "peakSpeed",
+      "expectation": "increase",
+      "tolerance": 0.000001
+    },
+    "acceptance": [
+      "独立用静、动摩擦力和匀加速公式检查每个通道、起滑和终点",
+      "在三维场景中核对木块与斜面接触、方向和位移，重算后检查新轨迹"
+    ]
+  },
+  "config": {
+    "selected": "incline_friction",
+    "comparison": null,
+    "specs": {
+      "incline_friction": {
+        "id": "bc550028-bd23-4e7e-b011-50135c15d0a1",
+        "question": "把斜面抬高到多少度，木块会从静止开始滑动？",
+        "model": {
+          "id": "incline_friction",
+          "version": "1.0.0"
+        },
+        "parameters": {
+          "angle": 0.3490658503988659,
+          "roughness": 0.5
+        },
+        "units": {
+          "duration": "s",
+          "step": "s",
+          "angle": "rad",
+          "roughness": "1"
+        },
+        "initial": {},
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "boundary": [
+          "沿斜面向下为正，木块前缘到达斜面末端（滑行 2.4 m）时结束记录。"
+        ],
+        "assumptions": [
+          "每轮固定角度，从静止释放。",
+          "木块质量为 1 kg，g = 9.81 m/s²。摩擦均匀，动摩擦系数为静摩擦系数的 75%。"
+        ],
+        "goals": [
+          "保持表面相同，对比临界角两侧的运动状态和速度曲线。",
+          "调节角度和粗糙度，从静止释放，比较何时起滑和滑动时的速度。"
+        ],
+        "measurements": [
+          "criticalAngle",
+          "slipTime",
+          "endTime",
+          "peakSpeed"
+        ]
+      }
+    },
+    "control": {
+      "key": "angle",
+      "value": 0.6108652381980153,
+      "id": "9626ee51-3a28-47ab-ad66-016e122d765b"
+    }
+  }
+}

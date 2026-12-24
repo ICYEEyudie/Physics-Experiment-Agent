@@ -1,0 +1,85 @@
+{
+  "config": {
+    "selected": "spatial_incline",
+    "comparison": null,
+    "specs": {
+      "spatial_incline": {
+        "id": "spatial40-i02",
+        "question": "3D incline friction",
+        "model": {
+          "id": "spatial_incline",
+          "version": "1.0.0"
+        },
+        "parameters": {
+          "angle": 0.6632251157578452,
+          "roughness": 0.46
+        },
+        "units": {
+          "duration": "s",
+          "step": "s",
+          "angle": "rad",
+          "roughness": "1",
+          "downSpeed": "m/s",
+          "crossSpeed": "m/s"
+        },
+        "initial": {
+          "downSpeed": 0.8,
+          "crossSpeed": 0.23
+        },
+        "solver": {
+          "duration": 4,
+          "step": 0.01
+        },
+        "boundary": [
+          "Stop as soon as the center reaches the bottom or either side. No post-edge flight is modelled."
+        ],
+        "assumptions": [
+          "1 kg block modelled by its sliding center, g=9.81 m/s². Starts at the midpoint of the top edge.",
+          "Ramp length 2.4 m, width 1.6 m. Kinetic friction opposes the full in-plane velocity. μk=0.75 μs.",
+          "downSpeed/crossSpeed refer to downhill and transverse (+z) components on the ramp."
+        ],
+        "goals": [
+          "Predict whether a diagonal launch exits sideways, and how friction changes the exit."
+        ],
+        "measurements": [
+          "criticalAngle",
+          "exitTime",
+          "sideExit",
+          "exitSpeed",
+          "exitCross",
+          "finalCross"
+        ]
+      }
+    },
+    "control": {
+      "key": "crossSpeed",
+      "value": 2.2,
+      "id": "7507f0a8-9f04-4335-9893-091730253f23"
+    }
+  },
+  "evidence": {
+    "itemId": "I02-1",
+    "archivedRunIds": [
+      "24f6a854-60e4-4646-a7b3-dea785a90f6e",
+      "f36376e4-b54d-43c8-9e88-f37e80e239d4"
+    ],
+    "summary": [
+      {
+        "criticalAngle": 0.4311387407187822,
+        "exitTime": 0.9771127627424174,
+        "sideExit": 0,
+        "exitSpeed": 4.10573911385437,
+        "exitCross": 0.10730552436819683,
+        "finalCross": 0.10730552436819683
+      },
+      {
+        "criticalAngle": 0.4311387407187822,
+        "exitTime": 0.46408469602694824,
+        "sideExit": 1,
+        "exitSpeed": 3.056931196693787,
+        "exitCross": 0.8000000000000114,
+        "finalCross": 0.8000000000000114
+      }
+    ]
+  }
+}

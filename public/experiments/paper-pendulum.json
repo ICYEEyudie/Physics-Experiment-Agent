@@ -1,0 +1,88 @@
+{
+  "config": {
+    "selected": "spherical_pendulum",
+    "comparison": null,
+    "specs": {
+      "spherical_pendulum": {
+        "id": "spatial40-p02",
+        "question": "3D spherical pendulum",
+        "model": {
+          "id": "spherical_pendulum",
+          "version": "1.0.0"
+        },
+        "parameters": {
+          "length": 1.3,
+          "mass": 1,
+          "gravity": 9.81
+        },
+        "units": {
+          "duration": "s",
+          "step": "s",
+          "length": "m",
+          "mass": "kg",
+          "gravity": "m/s²",
+          "tilt": "rad",
+          "azimuth": "rad",
+          "radialSpeed": "m/s",
+          "tangentSpeed": "m/s"
+        },
+        "initial": {
+          "tilt": 0.48,
+          "azimuth": 0.37,
+          "radialSpeed": 0,
+          "tangentSpeed": 0.95
+        },
+        "solver": {
+          "duration": 7,
+          "step": 0.0125
+        },
+        "boundary": [
+          "Rod fixes distance to the pivot."
+        ],
+        "assumptions": [
+          "Ideal rigid massless rod, point bob, frictionless pivot. x/z horizontal, y measured upward relative to the pivot.",
+          "Positive radialSpeed increases tilt. Positive tangentSpeed moves toward increasing azimuth from +x toward +z.",
+          "Energy measured relative to the lowest bob position."
+        ],
+        "goals": [
+          "Compare a planar swing, a precessing swing and a conical orbit by changing sideways launch velocity."
+        ],
+        "measurements": [
+          "maxTilt",
+          "minTilt",
+          "energyInitial",
+          "angularMomentumY",
+          "finalSpeed"
+        ]
+      }
+    },
+    "control": {
+      "key": "tangentSpeed",
+      "value": 0,
+      "id": "674fb31c-4434-4761-87a3-987c33f377eb"
+    }
+  },
+  "evidence": {
+    "itemId": "P02-1",
+    "archivedRunIds": [
+      "feb5517d-6e52-45c7-8101-696dd54f8456",
+      "1fe01574-91f0-49bc-a5a1-ebd9b9318162"
+    ],
+    "summary": [
+      {
+        "minTilt": 0.25899117691528073,
+        "maxTilt": 0.48,
+        "energyInitial": 1.8924037497957893,
+        "angularMomentumY": -0.5702972817937314,
+        "finalSpeed": 0.9511401088076527
+      },
+      {
+        "minTilt": 0.0010546044156571998,
+        "maxTilt": 0.48,
+        "energyInitial": 1.4411537497957891,
+        "angularMomentumY": 0,
+        "finalSpeed": 0.17214385591246134
+      }
+    ]
+  }
+}
